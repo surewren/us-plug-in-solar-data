@@ -25,6 +25,17 @@ The tables come from [Surewren](https://www.surewren.com/), an independent guide
 
 Method, charts and notes: [surewren.com/data](https://www.surewren.com/data/).
 
+## Maps that update themselves
+
+Two pictures keep the same address and change on the day a law starts or ends. You can use them on your own site:
+
+- Where plug-in solar is legal: `https://www.surewren.com/map/plug-in-solar-states.png`
+- Where the law helps renters: `https://www.surewren.com/map/plug-in-solar-renters.png`
+
+![Map of the U.S. states where plug-in solar is legal](https://www.surewren.com/map/plug-in-solar-states.png)
+
+Code to paste into a page is on [surewren.com/data](https://www.surewren.com/data/#live-map).
+
 ## Use
 
 Free for any use, also commercial. Name Surewren and link to the page you took the number from. Laws and prices change, so please add the date too. See [LICENSE.md](LICENSE.md).
