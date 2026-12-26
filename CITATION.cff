@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these tables, please name Surewren and link to the data page."
+title: "U.S. plug-in solar data"
+type: dataset
+authors:
+  - family-names: Zhylin
+    given-names: Oleksii
+url: "https://www.surewren.com/data/"
+repository-code: "https://github.com/surewren/us-plug-in-solar-data"
