@@ -1,0 +1,39 @@
+name: Update data
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the tables from surewren.com
+        run: |
+          mkdir -p data
+          for f in \
+            plug-in-solar-state-laws:state,abbr \
+            plug-in-solar-kit-prices:date,kit \
+            ul-3700-certified-products:product,brand \
+            solar-panel-output-by-state-direction-tilt:state,abbr \
+            plug-in-solar-output-by-zip-area:zip3,state \
+            best-solar-panel-angle-by-state:state,best_tilt \
+            two-panel-readings:month,panels; do
+            name="${f%%:*}"; head="${f#*:}"
+            curl -fsSL --retry 3 --retry-delay 20 -A "surewren-data-copy (+https://github.com/surewren/us-plug-in-solar-data)" \
+              "https://www.surewren.com/data/$name.csv" -o new.csv
+            # keep the old file if the answer is not the table we expect
+            if head -n 1 new.csv | grep -q "^$head"; then mv new.csv "data/$name.csv"; else echo "::error::$name looks wrong"; exit 1; fi
+            sleep 3
+          done
+      - name: Save what changed
+        run: |
+          git config user.name "surewren"
+          git config user.email "hello@surewren.com"
+          git add data
+          git diff --staged --quiet || (git commit -m "Update $(git diff --staged --name-only | xargs -n1 basename | tr '\n' ' ')" && git push)
