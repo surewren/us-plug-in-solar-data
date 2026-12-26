@@ -14,7 +14,7 @@ The tables come from [Surewren](https://www.surewren.com/), an independent guide
 | [solar-panel-output-by-state-direction-tilt.csv](data/solar-panel-output-by-state-direction-tilt.csv) | Yearly output of 400 watts for 8 directions and 7 tilts in each state | 2,856 |
 | [plug-in-solar-output-by-zip-area.csv](data/plug-in-solar-output-by-zip-area.csv) | Yearly output of 400 watts by the first three digits of the ZIP code | 911 |
 | [best-solar-panel-angle-by-state.csv](data/best-solar-panel-angle-by-state.csv) | Best tilt for the whole year, for summer and for winter | 51 |
-| [two-panel-readings.csv](data/two-panel-readings.csv) | Monthly readings from two real 430-watt panels that stand upright | one per month |
+| [two-panel-readings.csv](data/two-panel-readings.csv) | Monthly readings from two real 435-watt panels that stand upright | one per month |
 
 ## How the numbers are made
 
