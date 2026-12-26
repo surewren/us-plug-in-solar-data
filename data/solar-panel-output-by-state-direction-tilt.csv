@@ -1,0 +1,2857 @@
+state,abbr,facing,tilt_degrees,kwh_per_year_400_watts,share_of_best_percent
+Alabama,AL,N,0,504,87
+Alabama,AL,N,15,430,74
+Alabama,AL,N,30,338,58
+Alabama,AL,N,45,255,44
+Alabama,AL,N,60,189,33
+Alabama,AL,N,75,145,25
+Alabama,AL,N,90,131,23
+Alabama,AL,NE,0,504,87
+Alabama,AL,NE,15,453,78
+Alabama,AL,NE,30,389,67
+Alabama,AL,NE,45,322,56
+Alabama,AL,NE,60,265,46
+Alabama,AL,NE,75,222,38
+Alabama,AL,NE,90,188,33
+Alabama,AL,E,0,504,87
+Alabama,AL,E,15,501,87
+Alabama,AL,E,30,479,83
+Alabama,AL,E,45,443,77
+Alabama,AL,E,60,397,69
+Alabama,AL,E,75,346,60
+Alabama,AL,E,90,292,51
+Alabama,AL,SE,0,504,87
+Alabama,AL,SE,15,542,94
+Alabama,AL,SE,30,551,95
+Alabama,AL,SE,45,531,92
+Alabama,AL,SE,60,488,84
+Alabama,AL,SE,75,425,74
+Alabama,AL,SE,90,350,61
+Alabama,AL,S,0,504,87
+Alabama,AL,S,15,557,96
+Alabama,AL,S,30,578,100
+Alabama,AL,S,45,563,97
+Alabama,AL,S,60,518,90
+Alabama,AL,S,75,444,77
+Alabama,AL,S,90,350,61
+Alabama,AL,SW,0,504,87
+Alabama,AL,SW,15,538,93
+Alabama,AL,SW,30,545,94
+Alabama,AL,SW,45,523,90
+Alabama,AL,SW,60,478,83
+Alabama,AL,SW,75,416,72
+Alabama,AL,SW,90,342,59
+Alabama,AL,W,0,504,87
+Alabama,AL,W,15,495,86
+Alabama,AL,W,30,470,81
+Alabama,AL,W,45,431,75
+Alabama,AL,W,60,386,67
+Alabama,AL,W,75,336,58
+Alabama,AL,W,90,284,49
+Alabama,AL,NW,0,504,87
+Alabama,AL,NW,15,450,78
+Alabama,AL,NW,30,382,66
+Alabama,AL,NW,45,314,54
+Alabama,AL,NW,60,257,44
+Alabama,AL,NW,75,215,37
+Alabama,AL,NW,90,184,32
+Alaska,AK,N,0,295,78
+Alaska,AK,N,15,245,64
+Alaska,AK,N,30,199,52
+Alaska,AK,N,45,162,43
+Alaska,AK,N,60,142,37
+Alaska,AK,N,75,128,34
+Alaska,AK,N,90,114,30
+Alaska,AK,NE,0,295,78
+Alaska,AK,NE,15,260,68
+Alaska,AK,NE,30,228,60
+Alaska,AK,NE,45,203,53
+Alaska,AK,NE,60,184,48
+Alaska,AK,NE,75,164,43
+Alaska,AK,NE,90,144,38
+Alaska,AK,E,0,295,78
+Alaska,AK,E,15,295,78
+Alaska,AK,E,30,291,77
+Alaska,AK,E,45,280,74
+Alaska,AK,E,60,263,69
+Alaska,AK,E,75,240,63
+Alaska,AK,E,90,210,55
+Alaska,AK,SE,0,295,78
+Alaska,AK,SE,15,329,87
+Alaska,AK,SE,30,349,92
+Alaska,AK,SE,45,351,92
+Alaska,AK,SE,60,339,89
+Alaska,AK,SE,75,312,82
+Alaska,AK,SE,90,273,72
+Alaska,AK,S,0,295,78
+Alaska,AK,S,15,342,90
+Alaska,AK,S,30,372,98
+Alaska,AK,S,45,380,100
+Alaska,AK,S,60,369,97
+Alaska,AK,S,75,340,89
+Alaska,AK,S,90,296,78
+Alaska,AK,SW,0,295,78
+Alaska,AK,SW,15,328,86
+Alaska,AK,SW,30,348,92
+Alaska,AK,SW,45,351,92
+Alaska,AK,SW,60,338,89
+Alaska,AK,SW,75,311,82
+Alaska,AK,SW,90,272,72
+Alaska,AK,W,0,295,78
+Alaska,AK,W,15,294,77
+Alaska,AK,W,30,290,76
+Alaska,AK,W,45,279,73
+Alaska,AK,W,60,261,69
+Alaska,AK,W,75,237,62
+Alaska,AK,W,90,208,55
+Alaska,AK,NW,0,295,78
+Alaska,AK,NW,15,259,68
+Alaska,AK,NW,30,227,60
+Alaska,AK,NW,45,202,53
+Alaska,AK,NW,60,182,48
+Alaska,AK,NW,75,163,43
+Alaska,AK,NW,90,142,37
+Arizona,AZ,N,0,622,86
+Arizona,AZ,N,15,523,73
+Arizona,AZ,N,30,401,56
+Arizona,AZ,N,45,294,41
+Arizona,AZ,N,60,207,29
+Arizona,AZ,N,75,149,21
+Arizona,AZ,N,90,136,19
+Arizona,AZ,NE,0,622,86
+Arizona,AZ,NE,15,554,77
+Arizona,AZ,NE,30,469,65
+Arizona,AZ,NE,45,383,53
+Arizona,AZ,NE,60,313,43
+Arizona,AZ,NE,75,261,36
+Arizona,AZ,NE,90,223,31
+Arizona,AZ,E,0,622,86
+Arizona,AZ,E,15,617,86
+Arizona,AZ,E,30,592,82
+Arizona,AZ,E,45,548,76
+Arizona,AZ,E,60,494,69
+Arizona,AZ,E,75,433,60
+Arizona,AZ,E,90,367,51
+Arizona,AZ,SE,0,622,86
+Arizona,AZ,SE,15,672,93
+Arizona,AZ,SE,30,687,95
+Arizona,AZ,SE,45,664,92
+Arizona,AZ,SE,60,611,85
+Arizona,AZ,SE,75,533,74
+Arizona,AZ,SE,90,438,61
+Arizona,AZ,S,0,622,86
+Arizona,AZ,S,15,692,96
+Arizona,AZ,S,30,720,100
+Arizona,AZ,S,45,703,98
+Arizona,AZ,S,60,645,90
+Arizona,AZ,S,75,551,77
+Arizona,AZ,S,90,429,60
+Arizona,AZ,SW,0,622,86
+Arizona,AZ,SW,15,668,93
+Arizona,AZ,SW,30,680,94
+Arizona,AZ,SW,45,655,91
+Arizona,AZ,SW,60,602,84
+Arizona,AZ,SW,75,524,73
+Arizona,AZ,SW,90,430,60
+Arizona,AZ,W,0,622,86
+Arizona,AZ,W,15,612,85
+Arizona,AZ,W,30,583,81
+Arizona,AZ,W,45,537,75
+Arizona,AZ,W,60,483,67
+Arizona,AZ,W,75,422,59
+Arizona,AZ,W,90,358,50
+Arizona,AZ,NW,0,622,86
+Arizona,AZ,NW,15,550,76
+Arizona,AZ,NW,30,462,64
+Arizona,AZ,NW,45,376,52
+Arizona,AZ,NW,60,306,43
+Arizona,AZ,NW,75,255,35
+Arizona,AZ,NW,90,218,30
+Arkansas,AR,N,0,492,86
+Arkansas,AR,N,15,416,73
+Arkansas,AR,N,30,325,57
+Arkansas,AR,N,45,245,43
+Arkansas,AR,N,60,181,32
+Arkansas,AR,N,75,139,24
+Arkansas,AR,N,90,127,22
+Arkansas,AR,NE,0,492,86
+Arkansas,AR,NE,15,439,77
+Arkansas,AR,NE,30,375,66
+Arkansas,AR,NE,45,310,54
+Arkansas,AR,NE,60,256,45
+Arkansas,AR,NE,75,215,38
+Arkansas,AR,NE,90,184,32
+Arkansas,AR,E,0,492,86
+Arkansas,AR,E,15,488,86
+Arkansas,AR,E,30,468,82
+Arkansas,AR,E,45,433,76
+Arkansas,AR,E,60,391,69
+Arkansas,AR,E,75,342,60
+Arkansas,AR,E,90,290,51
+Arkansas,AR,SE,0,492,86
+Arkansas,AR,SE,15,530,93
+Arkansas,AR,SE,30,542,95
+Arkansas,AR,SE,45,524,92
+Arkansas,AR,SE,60,483,85
+Arkansas,AR,SE,75,423,74
+Arkansas,AR,SE,90,350,62
+Arkansas,AR,S,0,492,86
+Arkansas,AR,S,15,546,96
+Arkansas,AR,S,30,569,100
+Arkansas,AR,S,45,556,98
+Arkansas,AR,S,60,514,90
+Arkansas,AR,S,75,443,78
+Arkansas,AR,S,90,351,62
+Arkansas,AR,SW,0,492,86
+Arkansas,AR,SW,15,527,93
+Arkansas,AR,SW,30,536,94
+Arkansas,AR,SW,45,517,91
+Arkansas,AR,SW,60,475,83
+Arkansas,AR,SW,75,415,73
+Arkansas,AR,SW,90,342,60
+Arkansas,AR,W,0,492,86
+Arkansas,AR,W,15,484,85
+Arkansas,AR,W,30,461,81
+Arkansas,AR,W,45,424,75
+Arkansas,AR,W,60,381,67
+Arkansas,AR,W,75,333,59
+Arkansas,AR,W,90,282,50
+Arkansas,AR,NW,0,492,86
+Arkansas,AR,NW,15,437,77
+Arkansas,AR,NW,30,370,65
+Arkansas,AR,NW,45,305,54
+Arkansas,AR,NW,60,251,44
+Arkansas,AR,NW,75,211,37
+Arkansas,AR,NW,90,181,32
+California,CA,N,0,589,87
+California,CA,N,15,498,73
+California,CA,N,30,385,57
+California,CA,N,45,282,41
+California,CA,N,60,197,29
+California,CA,N,75,142,21
+California,CA,N,90,129,19
+California,CA,NE,0,589,87
+California,CA,NE,15,520,76
+California,CA,NE,30,436,64
+California,CA,NE,45,351,52
+California,CA,NE,60,282,41
+California,CA,NE,75,232,34
+California,CA,NE,90,194,29
+California,CA,E,0,589,87
+California,CA,E,15,570,84
+California,CA,E,30,533,78
+California,CA,E,45,479,70
+California,CA,E,60,418,61
+California,CA,E,75,354,52
+California,CA,E,90,290,43
+California,CA,SE,0,589,87
+California,CA,SE,15,628,92
+California,CA,SE,30,633,93
+California,CA,SE,45,600,88
+California,CA,SE,60,542,80
+California,CA,SE,75,464,68
+California,CA,SE,90,373,55
+California,CA,S,0,589,87
+California,CA,S,15,654,96
+California,CA,S,30,680,100
+California,CA,S,45,658,97
+California,CA,S,60,599,88
+California,CA,S,75,507,75
+California,CA,S,90,392,58
+California,CA,SW,0,589,87
+California,CA,SW,15,632,93
+California,CA,SW,30,642,94
+California,CA,SW,45,614,90
+California,CA,SW,60,559,82
+California,CA,SW,75,483,71
+California,CA,SW,90,393,58
+California,CA,W,0,589,87
+California,CA,W,15,579,85
+California,CA,W,30,551,81
+California,CA,W,45,504,74
+California,CA,W,60,450,66
+California,CA,W,75,390,57
+California,CA,W,90,328,48
+California,CA,NW,0,589,87
+California,CA,NW,15,523,77
+California,CA,NW,30,441,65
+California,CA,NW,45,357,53
+California,CA,NW,60,290,43
+California,CA,NW,75,241,35
+California,CA,NW,90,205,30
+Colorado,CO,N,0,540,83
+Colorado,CO,N,15,441,67
+Colorado,CO,N,30,335,51
+Colorado,CO,N,45,246,38
+Colorado,CO,N,60,178,27
+Colorado,CO,N,75,144,22
+Colorado,CO,N,90,136,21
+Colorado,CO,NE,0,540,83
+Colorado,CO,NE,15,480,73
+Colorado,CO,NE,30,409,63
+Colorado,CO,NE,45,342,52
+Colorado,CO,NE,60,288,44
+Colorado,CO,NE,75,246,38
+Colorado,CO,NE,90,212,32
+Colorado,CO,E,0,540,83
+Colorado,CO,E,15,547,84
+Colorado,CO,E,30,534,82
+Colorado,CO,E,45,504,77
+Colorado,CO,E,60,461,70
+Colorado,CO,E,75,408,62
+Colorado,CO,E,90,349,53
+Colorado,CO,SE,0,540,83
+Colorado,CO,SE,15,601,92
+Colorado,CO,SE,30,629,96
+Colorado,CO,SE,45,622,95
+Colorado,CO,SE,60,584,89
+Colorado,CO,SE,75,521,80
+Colorado,CO,SE,90,436,67
+Colorado,CO,S,0,540,83
+Colorado,CO,S,15,616,94
+Colorado,CO,S,30,654,100
+Colorado,CO,S,45,652,100
+Colorado,CO,S,60,613,94
+Colorado,CO,S,75,541,83
+Colorado,CO,S,90,439,67
+Colorado,CO,SW,0,540,83
+Colorado,CO,SW,15,584,89
+Colorado,CO,SW,30,600,92
+Colorado,CO,SW,45,584,89
+Colorado,CO,SW,60,542,83
+Colorado,CO,SW,75,479,73
+Colorado,CO,SW,90,400,61
+Colorado,CO,W,0,540,83
+Colorado,CO,W,15,523,80
+Colorado,CO,W,30,493,75
+Colorado,CO,W,45,453,69
+Colorado,CO,W,60,407,62
+Colorado,CO,W,75,356,54
+Colorado,CO,W,90,304,46
+Colorado,CO,NW,0,540,83
+Colorado,CO,NW,15,462,71
+Colorado,CO,NW,30,377,58
+Colorado,CO,NW,45,302,46
+Colorado,CO,NW,60,248,38
+Colorado,CO,NW,75,212,32
+Colorado,CO,NW,90,185,28
+Connecticut,CT,N,0,431,84
+Connecticut,CT,N,15,357,69
+Connecticut,CT,N,30,279,54
+Connecticut,CT,N,45,212,41
+Connecticut,CT,N,60,158,31
+Connecticut,CT,N,75,131,25
+Connecticut,CT,N,90,123,24
+Connecticut,CT,NE,0,431,84
+Connecticut,CT,NE,15,379,74
+Connecticut,CT,NE,30,320,62
+Connecticut,CT,NE,45,267,52
+Connecticut,CT,NE,60,225,44
+Connecticut,CT,NE,75,194,38
+Connecticut,CT,NE,90,169,33
+Connecticut,CT,E,0,431,84
+Connecticut,CT,E,15,426,83
+Connecticut,CT,E,30,409,79
+Connecticut,CT,E,45,382,74
+Connecticut,CT,E,60,347,67
+Connecticut,CT,E,75,307,60
+Connecticut,CT,E,90,263,51
+Connecticut,CT,SE,0,431,84
+Connecticut,CT,SE,15,469,91
+Connecticut,CT,SE,30,484,94
+Connecticut,CT,SE,45,476,92
+Connecticut,CT,SE,60,447,87
+Connecticut,CT,SE,75,398,77
+Connecticut,CT,SE,90,335,65
+Connecticut,CT,S,0,431,84
+Connecticut,CT,S,15,487,95
+Connecticut,CT,S,30,515,100
+Connecticut,CT,S,45,514,100
+Connecticut,CT,S,60,485,94
+Connecticut,CT,S,75,430,83
+Connecticut,CT,S,90,352,68
+Connecticut,CT,SW,0,431,84
+Connecticut,CT,SW,15,469,91
+Connecticut,CT,SW,30,483,94
+Connecticut,CT,SW,45,474,92
+Connecticut,CT,SW,60,444,86
+Connecticut,CT,SW,75,396,77
+Connecticut,CT,SW,90,333,65
+Connecticut,CT,W,0,431,84
+Connecticut,CT,W,15,425,83
+Connecticut,CT,W,30,406,79
+Connecticut,CT,W,45,379,74
+Connecticut,CT,W,60,345,67
+Connecticut,CT,W,75,305,59
+Connecticut,CT,W,90,261,51
+Connecticut,CT,NW,0,431,84
+Connecticut,CT,NW,15,378,73
+Connecticut,CT,NW,30,318,62
+Connecticut,CT,NW,45,265,51
+Connecticut,CT,NW,60,223,43
+Connecticut,CT,NW,75,192,37
+Connecticut,CT,NW,90,168,33
+Delaware,DE,N,0,459,84
+Delaware,DE,N,15,382,70
+Delaware,DE,N,30,298,55
+Delaware,DE,N,45,225,41
+Delaware,DE,N,60,166,30
+Delaware,DE,N,75,135,25
+Delaware,DE,N,90,126,23
+Delaware,DE,NE,0,459,84
+Delaware,DE,NE,15,406,74
+Delaware,DE,NE,30,344,63
+Delaware,DE,NE,45,286,52
+Delaware,DE,NE,60,240,44
+Delaware,DE,NE,75,205,38
+Delaware,DE,NE,90,177,32
+Delaware,DE,E,0,459,84
+Delaware,DE,E,15,456,84
+Delaware,DE,E,30,439,80
+Delaware,DE,E,45,409,75
+Delaware,DE,E,60,371,68
+Delaware,DE,E,75,326,60
+Delaware,DE,E,90,278,51
+Delaware,DE,SE,0,459,84
+Delaware,DE,SE,15,501,92
+Delaware,DE,SE,30,517,95
+Delaware,DE,SE,45,505,92
+Delaware,DE,SE,60,471,86
+Delaware,DE,SE,75,417,76
+Delaware,DE,SE,90,348,64
+Delaware,DE,S,0,459,84
+Delaware,DE,S,15,517,95
+Delaware,DE,S,30,546,100
+Delaware,DE,S,45,541,99
+Delaware,DE,S,60,506,93
+Delaware,DE,S,75,445,82
+Delaware,DE,S,90,360,66
+Delaware,DE,SW,0,459,84
+Delaware,DE,SW,15,498,91
+Delaware,DE,SW,30,511,94
+Delaware,DE,SW,45,498,91
+Delaware,DE,SW,60,463,85
+Delaware,DE,SW,75,409,75
+Delaware,DE,SW,90,341,62
+Delaware,DE,W,0,459,84
+Delaware,DE,W,15,452,83
+Delaware,DE,W,30,431,79
+Delaware,DE,W,45,399,73
+Delaware,DE,W,60,361,66
+Delaware,DE,W,75,317,58
+Delaware,DE,W,90,270,49
+Delaware,DE,NW,0,459,84
+Delaware,DE,NW,15,403,74
+Delaware,DE,NW,30,339,62
+Delaware,DE,NW,45,280,51
+Delaware,DE,NW,60,234,43
+Delaware,DE,NW,75,199,36
+Delaware,DE,NW,90,173,32
+District of Columbia,DC,N,0,459,84
+District of Columbia,DC,N,15,382,70
+District of Columbia,DC,N,30,297,54
+District of Columbia,DC,N,45,225,41
+District of Columbia,DC,N,60,167,31
+District of Columbia,DC,N,75,136,25
+District of Columbia,DC,N,90,126,23
+District of Columbia,DC,NE,0,459,84
+District of Columbia,DC,NE,15,406,74
+District of Columbia,DC,NE,30,345,63
+District of Columbia,DC,NE,45,286,52
+District of Columbia,DC,NE,60,240,44
+District of Columbia,DC,NE,75,204,37
+District of Columbia,DC,NE,90,176,32
+District of Columbia,DC,E,0,459,84
+District of Columbia,DC,E,15,456,84
+District of Columbia,DC,E,30,439,80
+District of Columbia,DC,E,45,409,75
+District of Columbia,DC,E,60,370,68
+District of Columbia,DC,E,75,325,60
+District of Columbia,DC,E,90,277,51
+District of Columbia,DC,SE,0,459,84
+District of Columbia,DC,SE,15,501,92
+District of Columbia,DC,SE,30,517,95
+District of Columbia,DC,SE,45,505,92
+District of Columbia,DC,SE,60,470,86
+District of Columbia,DC,SE,75,416,76
+District of Columbia,DC,SE,90,347,64
+District of Columbia,DC,S,0,459,84
+District of Columbia,DC,S,15,518,95
+District of Columbia,DC,S,30,546,100
+District of Columbia,DC,S,45,541,99
+District of Columbia,DC,S,60,507,93
+District of Columbia,DC,S,75,445,82
+District of Columbia,DC,S,90,360,66
+District of Columbia,DC,SW,0,459,84
+District of Columbia,DC,SW,15,498,91
+District of Columbia,DC,SW,30,511,94
+District of Columbia,DC,SW,45,497,91
+District of Columbia,DC,SW,60,462,85
+District of Columbia,DC,SW,75,408,75
+District of Columbia,DC,SW,90,340,62
+District of Columbia,DC,W,0,459,84
+District of Columbia,DC,W,15,452,83
+District of Columbia,DC,W,30,431,79
+District of Columbia,DC,W,45,399,73
+District of Columbia,DC,W,60,360,66
+District of Columbia,DC,W,75,316,58
+District of Columbia,DC,W,90,269,49
+District of Columbia,DC,NW,0,459,84
+District of Columbia,DC,NW,15,403,74
+District of Columbia,DC,NW,30,339,62
+District of Columbia,DC,NW,45,279,51
+District of Columbia,DC,NW,60,233,43
+District of Columbia,DC,NW,75,199,36
+District of Columbia,DC,NW,90,172,32
+Florida,FL,N,0,535,90
+Florida,FL,N,15,466,78
+Florida,FL,N,30,374,63
+Florida,FL,N,45,284,48
+Florida,FL,N,60,212,36
+Florida,FL,N,75,159,27
+Florida,FL,N,90,137,23
+Florida,FL,NE,0,535,90
+Florida,FL,NE,15,495,83
+Florida,FL,NE,30,435,73
+Florida,FL,NE,45,368,62
+Florida,FL,NE,60,306,51
+Florida,FL,NE,75,255,43
+Florida,FL,NE,90,214,36
+Florida,FL,E,0,535,90
+Florida,FL,E,15,540,91
+Florida,FL,E,30,524,88
+Florida,FL,E,45,489,82
+Florida,FL,E,60,441,74
+Florida,FL,E,75,386,65
+Florida,FL,E,90,326,55
+Florida,FL,SE,0,535,90
+Florida,FL,SE,15,575,96
+Florida,FL,SE,30,584,98
+Florida,FL,SE,45,562,94
+Florida,FL,SE,60,514,86
+Florida,FL,SE,75,446,75
+Florida,FL,SE,90,364,61
+Florida,FL,S,0,535,90
+Florida,FL,S,15,582,98
+Florida,FL,S,30,596,100
+Florida,FL,S,45,572,96
+Florida,FL,S,60,518,87
+Florida,FL,S,75,435,73
+Florida,FL,S,90,336,56
+Florida,FL,SW,0,535,90
+Florida,FL,SW,15,558,94
+Florida,FL,SW,30,555,93
+Florida,FL,SW,45,523,88
+Florida,FL,SW,60,472,79
+Florida,FL,SW,75,405,68
+Florida,FL,SW,90,330,55
+Florida,FL,W,0,535,90
+Florida,FL,W,15,517,87
+Florida,FL,W,30,483,81
+Florida,FL,W,45,438,73
+Florida,FL,W,60,388,65
+Florida,FL,W,75,335,56
+Florida,FL,W,90,283,47
+Florida,FL,NW,0,535,90
+Florida,FL,NW,15,478,80
+Florida,FL,NW,30,405,68
+Florida,FL,NW,45,330,55
+Florida,FL,NW,60,268,45
+Florida,FL,NW,75,222,37
+Florida,FL,NW,90,189,32
+Georgia,GA,N,0,499,87
+Georgia,GA,N,15,424,74
+Georgia,GA,N,30,332,58
+Georgia,GA,N,45,251,44
+Georgia,GA,N,60,186,32
+Georgia,GA,N,75,144,25
+Georgia,GA,N,90,131,23
+Georgia,GA,NE,0,499,87
+Georgia,GA,NE,15,447,78
+Georgia,GA,NE,30,381,66
+Georgia,GA,NE,45,315,55
+Georgia,GA,NE,60,259,45
+Georgia,GA,NE,75,217,38
+Georgia,GA,NE,90,185,32
+Georgia,GA,E,0,499,87
+Georgia,GA,E,15,494,86
+Georgia,GA,E,30,472,82
+Georgia,GA,E,45,435,76
+Georgia,GA,E,60,390,68
+Georgia,GA,E,75,339,59
+Georgia,GA,E,90,286,50
+Georgia,GA,SE,0,499,87
+Georgia,GA,SE,15,536,93
+Georgia,GA,SE,30,546,95
+Georgia,GA,SE,45,526,92
+Georgia,GA,SE,60,483,84
+Georgia,GA,SE,75,422,74
+Georgia,GA,SE,90,347,60
+Georgia,GA,S,0,499,87
+Georgia,GA,S,15,552,96
+Georgia,GA,S,30,574,100
+Georgia,GA,S,45,561,98
+Georgia,GA,S,60,517,90
+Georgia,GA,S,75,446,78
+Georgia,GA,S,90,353,61
+Georgia,GA,SW,0,499,87
+Georgia,GA,SW,15,534,93
+Georgia,GA,SW,30,542,94
+Georgia,GA,SW,45,522,91
+Georgia,GA,SW,60,479,83
+Georgia,GA,SW,75,417,73
+Georgia,GA,SW,90,343,60
+Georgia,GA,W,0,499,87
+Georgia,GA,W,15,491,86
+Georgia,GA,W,30,468,82
+Georgia,GA,W,45,430,75
+Georgia,GA,W,60,385,67
+Georgia,GA,W,75,335,58
+Georgia,GA,W,90,283,49
+Georgia,GA,NW,0,499,87
+Georgia,GA,NW,15,445,78
+Georgia,GA,NW,30,378,66
+Georgia,GA,NW,45,311,54
+Georgia,GA,NW,60,256,45
+Georgia,GA,NW,75,214,37
+Georgia,GA,NW,90,183,32
+Hawaii,HI,N,0,643,95
+Hawaii,HI,N,15,582,86
+Hawaii,HI,N,30,488,72
+Hawaii,HI,N,45,377,56
+Hawaii,HI,N,60,283,42
+Hawaii,HI,N,75,206,30
+Hawaii,HI,N,90,160,24
+Hawaii,HI,NE,0,643,95
+Hawaii,HI,NE,15,599,88
+Hawaii,HI,NE,30,530,78
+Hawaii,HI,NE,45,445,66
+Hawaii,HI,NE,60,363,54
+Hawaii,HI,NE,75,295,44
+Hawaii,HI,NE,90,243,36
+Hawaii,HI,E,0,643,95
+Hawaii,HI,E,15,635,94
+Hawaii,HI,E,30,603,89
+Hawaii,HI,E,45,549,81
+Hawaii,HI,E,60,486,72
+Hawaii,HI,E,75,417,62
+Hawaii,HI,E,90,348,51
+Hawaii,HI,SE,0,643,95
+Hawaii,HI,SE,15,666,98
+Hawaii,HI,SE,30,656,97
+Hawaii,HI,SE,45,612,90
+Hawaii,HI,SE,60,543,80
+Hawaii,HI,SE,75,457,68
+Hawaii,HI,SE,90,365,54
+Hawaii,HI,S,0,643,95
+Hawaii,HI,S,15,677,100
+Hawaii,HI,S,30,674,100
+Hawaii,HI,S,45,628,93
+Hawaii,HI,S,60,548,81
+Hawaii,HI,S,75,439,65
+Hawaii,HI,S,90,330,49
+Hawaii,HI,SW,0,643,95
+Hawaii,HI,SW,15,664,98
+Hawaii,HI,SW,30,653,96
+Hawaii,HI,SW,45,608,90
+Hawaii,HI,SW,60,538,79
+Hawaii,HI,SW,75,452,67
+Hawaii,HI,SW,90,360,53
+Hawaii,HI,W,0,643,95
+Hawaii,HI,W,15,633,94
+Hawaii,HI,W,30,599,88
+Hawaii,HI,W,45,545,81
+Hawaii,HI,W,60,481,71
+Hawaii,HI,W,75,412,61
+Hawaii,HI,W,90,343,51
+Hawaii,HI,NW,0,643,95
+Hawaii,HI,NW,15,598,88
+Hawaii,HI,NW,30,527,78
+Hawaii,HI,NW,45,442,65
+Hawaii,HI,NW,60,360,53
+Hawaii,HI,NW,75,292,43
+Hawaii,HI,NW,90,240,35
+Idaho,ID,N,0,496,83
+Idaho,ID,N,15,408,68
+Idaho,ID,N,30,316,53
+Idaho,ID,N,45,234,39
+Idaho,ID,N,60,170,28
+Idaho,ID,N,75,142,24
+Idaho,ID,N,90,133,22
+Idaho,ID,NE,0,496,83
+Idaho,ID,NE,15,436,73
+Idaho,ID,NE,30,369,62
+Idaho,ID,NE,45,307,51
+Idaho,ID,NE,60,260,43
+Idaho,ID,NE,75,225,38
+Idaho,ID,NE,90,196,33
+Idaho,ID,E,0,496,83
+Idaho,ID,E,15,494,82
+Idaho,ID,E,30,479,80
+Idaho,ID,E,45,451,75
+Idaho,ID,E,60,412,69
+Idaho,ID,E,75,367,61
+Idaho,ID,E,90,315,53
+Idaho,ID,SE,0,496,83
+Idaho,ID,SE,15,545,91
+Idaho,ID,SE,30,568,95
+Idaho,ID,SE,45,560,93
+Idaho,ID,SE,60,526,88
+Idaho,ID,SE,75,470,78
+Idaho,ID,SE,90,395,66
+Idaho,ID,S,0,496,83
+Idaho,ID,S,15,564,94
+Idaho,ID,S,30,599,100
+Idaho,ID,S,45,597,100
+Idaho,ID,S,60,562,94
+Idaho,ID,S,75,497,83
+Idaho,ID,S,90,405,68
+Idaho,ID,SW,0,496,83
+Idaho,ID,SW,15,542,90
+Idaho,ID,SW,30,561,94
+Idaho,ID,SW,45,550,92
+Idaho,ID,SW,60,515,86
+Idaho,ID,SW,75,458,76
+Idaho,ID,SW,90,385,64
+Idaho,ID,W,0,496,83
+Idaho,ID,W,15,489,82
+Idaho,ID,W,30,469,78
+Idaho,ID,W,45,438,73
+Idaho,ID,W,60,400,67
+Idaho,ID,W,75,355,59
+Idaho,ID,W,90,305,51
+Idaho,ID,NW,0,496,83
+Idaho,ID,NW,15,432,72
+Idaho,ID,NW,30,363,61
+Idaho,ID,NW,45,300,50
+Idaho,ID,NW,60,254,42
+Idaho,ID,NW,75,219,37
+Idaho,ID,NW,90,192,32
+Illinois,IL,N,0,432,84
+Illinois,IL,N,15,360,70
+Illinois,IL,N,30,283,55
+Illinois,IL,N,45,214,42
+Illinois,IL,N,60,158,31
+Illinois,IL,N,75,131,26
+Illinois,IL,N,90,121,24
+Illinois,IL,NE,0,432,84
+Illinois,IL,NE,15,382,74
+Illinois,IL,NE,30,325,63
+Illinois,IL,NE,45,271,53
+Illinois,IL,NE,60,228,44
+Illinois,IL,NE,75,195,38
+Illinois,IL,NE,90,169,33
+Illinois,IL,E,0,432,84
+Illinois,IL,E,15,429,84
+Illinois,IL,E,30,414,81
+Illinois,IL,E,45,386,75
+Illinois,IL,E,60,351,68
+Illinois,IL,E,75,309,60
+Illinois,IL,E,90,264,51
+Illinois,IL,SE,0,432,84
+Illinois,IL,SE,15,471,92
+Illinois,IL,SE,30,486,95
+Illinois,IL,SE,45,476,93
+Illinois,IL,SE,60,444,87
+Illinois,IL,SE,75,394,77
+Illinois,IL,SE,90,330,64
+Illinois,IL,S,0,432,84
+Illinois,IL,S,15,486,95
+Illinois,IL,S,30,513,100
+Illinois,IL,S,45,508,99
+Illinois,IL,S,60,476,93
+Illinois,IL,S,75,419,82
+Illinois,IL,S,90,340,66
+Illinois,IL,SW,0,432,84
+Illinois,IL,SW,15,468,91
+Illinois,IL,SW,30,481,94
+Illinois,IL,SW,45,469,91
+Illinois,IL,SW,60,436,85
+Illinois,IL,SW,75,386,75
+Illinois,IL,SW,90,322,63
+Illinois,IL,W,0,432,84
+Illinois,IL,W,15,425,83
+Illinois,IL,W,30,407,79
+Illinois,IL,W,45,378,74
+Illinois,IL,W,60,342,67
+Illinois,IL,W,75,301,59
+Illinois,IL,W,90,257,50
+Illinois,IL,NW,0,432,84
+Illinois,IL,NW,15,380,74
+Illinois,IL,NW,30,321,63
+Illinois,IL,NW,45,267,52
+Illinois,IL,NW,60,224,44
+Illinois,IL,NW,75,192,37
+Illinois,IL,NW,90,167,33
+Indiana,IN,N,0,453,85
+Indiana,IN,N,15,378,71
+Indiana,IN,N,30,297,56
+Indiana,IN,N,45,225,42
+Indiana,IN,N,60,168,31
+Indiana,IN,N,75,137,26
+Indiana,IN,N,90,127,24
+Indiana,IN,NE,0,453,85
+Indiana,IN,NE,15,401,75
+Indiana,IN,NE,30,340,64
+Indiana,IN,NE,45,282,53
+Indiana,IN,NE,60,236,44
+Indiana,IN,NE,75,201,38
+Indiana,IN,NE,90,173,32
+Indiana,IN,E,0,453,85
+Indiana,IN,E,15,448,84
+Indiana,IN,E,30,430,81
+Indiana,IN,E,45,399,75
+Indiana,IN,E,60,361,68
+Indiana,IN,E,75,317,59
+Indiana,IN,E,90,269,50
+Indiana,IN,SE,0,453,85
+Indiana,IN,SE,15,491,92
+Indiana,IN,SE,30,505,95
+Indiana,IN,SE,45,492,92
+Indiana,IN,SE,60,458,86
+Indiana,IN,SE,75,404,76
+Indiana,IN,SE,90,337,63
+Indiana,IN,S,0,453,85
+Indiana,IN,S,15,508,95
+Indiana,IN,S,30,534,100
+Indiana,IN,S,45,528,99
+Indiana,IN,S,60,493,92
+Indiana,IN,S,75,432,81
+Indiana,IN,S,90,350,66
+Indiana,IN,SW,0,453,85
+Indiana,IN,SW,15,490,92
+Indiana,IN,SW,30,502,94
+Indiana,IN,SW,45,488,91
+Indiana,IN,SW,60,453,85
+Indiana,IN,SW,75,399,75
+Indiana,IN,SW,90,332,62
+Indiana,IN,W,0,453,85
+Indiana,IN,W,15,446,84
+Indiana,IN,W,30,427,80
+Indiana,IN,W,45,395,74
+Indiana,IN,W,60,357,67
+Indiana,IN,W,75,313,59
+Indiana,IN,W,90,266,50
+Indiana,IN,NW,0,453,85
+Indiana,IN,NW,15,399,75
+Indiana,IN,NW,30,338,63
+Indiana,IN,NW,45,280,52
+Indiana,IN,NW,60,235,44
+Indiana,IN,NW,75,200,37
+Indiana,IN,NW,90,173,32
+Iowa,IA,N,0,463,83
+Iowa,IA,N,15,381,68
+Iowa,IA,N,30,296,53
+Iowa,IA,N,45,222,40
+Iowa,IA,N,60,165,30
+Iowa,IA,N,75,137,25
+Iowa,IA,N,90,127,23
+Iowa,IA,NE,0,463,83
+Iowa,IA,NE,15,406,73
+Iowa,IA,NE,30,342,61
+Iowa,IA,NE,45,283,51
+Iowa,IA,NE,60,237,42
+Iowa,IA,NE,75,204,37
+Iowa,IA,NE,90,177,32
+Iowa,IA,E,0,463,83
+Iowa,IA,E,15,459,82
+Iowa,IA,E,30,442,79
+Iowa,IA,E,45,412,74
+Iowa,IA,E,60,375,67
+Iowa,IA,E,75,331,59
+Iowa,IA,E,90,283,51
+Iowa,IA,SE,0,463,83
+Iowa,IA,SE,15,507,91
+Iowa,IA,SE,30,526,94
+Iowa,IA,SE,45,516,92
+Iowa,IA,SE,60,483,87
+Iowa,IA,SE,75,430,77
+Iowa,IA,SE,90,361,65
+Iowa,IA,S,0,463,83
+Iowa,IA,S,15,525,94
+Iowa,IA,S,30,558,100
+Iowa,IA,S,45,555,99
+Iowa,IA,S,60,523,94
+Iowa,IA,S,75,462,83
+Iowa,IA,S,90,378,68
+Iowa,IA,SW,0,463,83
+Iowa,IA,SW,15,506,91
+Iowa,IA,SW,30,523,94
+Iowa,IA,SW,45,512,92
+Iowa,IA,SW,60,479,86
+Iowa,IA,SW,75,425,76
+Iowa,IA,SW,90,356,64
+Iowa,IA,W,0,463,83
+Iowa,IA,W,15,457,82
+Iowa,IA,W,30,439,79
+Iowa,IA,W,45,409,73
+Iowa,IA,W,60,371,66
+Iowa,IA,W,75,327,59
+Iowa,IA,W,90,279,50
+Iowa,IA,NW,0,463,83
+Iowa,IA,NW,15,405,73
+Iowa,IA,NW,30,341,61
+Iowa,IA,NW,45,283,51
+Iowa,IA,NW,60,239,43
+Iowa,IA,NW,75,205,37
+Iowa,IA,NW,90,178,32
+Kansas,KS,N,0,517,84
+Kansas,KS,N,15,429,70
+Kansas,KS,N,30,329,54
+Kansas,KS,N,45,244,40
+Kansas,KS,N,60,176,29
+Kansas,KS,N,75,139,23
+Kansas,KS,N,90,129,21
+Kansas,KS,NE,0,517,84
+Kansas,KS,NE,15,454,74
+Kansas,KS,NE,30,381,62
+Kansas,KS,NE,45,312,51
+Kansas,KS,NE,60,258,42
+Kansas,KS,NE,75,218,36
+Kansas,KS,NE,90,188,31
+Kansas,KS,E,0,517,84
+Kansas,KS,E,15,510,83
+Kansas,KS,E,30,488,80
+Kansas,KS,E,45,452,74
+Kansas,KS,E,60,408,67
+Kansas,KS,E,75,358,58
+Kansas,KS,E,90,304,50
+Kansas,KS,SE,0,517,84
+Kansas,KS,SE,15,561,92
+Kansas,KS,SE,30,576,94
+Kansas,KS,SE,45,561,92
+Kansas,KS,SE,60,520,85
+Kansas,KS,SE,75,458,75
+Kansas,KS,SE,90,381,62
+Kansas,KS,S,0,517,84
+Kansas,KS,S,15,582,95
+Kansas,KS,S,30,613,100
+Kansas,KS,S,45,606,99
+Kansas,KS,S,60,565,92
+Kansas,KS,S,75,493,80
+Kansas,KS,S,90,395,64
+Kansas,KS,SW,0,517,84
+Kansas,KS,SW,15,562,92
+Kansas,KS,SW,30,579,94
+Kansas,KS,SW,45,564,92
+Kansas,KS,SW,60,524,85
+Kansas,KS,SW,75,462,75
+Kansas,KS,SW,90,384,63
+Kansas,KS,W,0,517,84
+Kansas,KS,W,15,512,84
+Kansas,KS,W,30,491,80
+Kansas,KS,W,45,457,75
+Kansas,KS,W,60,413,67
+Kansas,KS,W,75,363,59
+Kansas,KS,W,90,309,50
+Kansas,KS,NW,0,517,84
+Kansas,KS,NW,15,456,74
+Kansas,KS,NW,30,384,63
+Kansas,KS,NW,45,316,52
+Kansas,KS,NW,60,263,43
+Kansas,KS,NW,75,223,36
+Kansas,KS,NW,90,192,31
+Kentucky,KY,N,0,459,85
+Kentucky,KY,N,15,386,72
+Kentucky,KY,N,30,303,56
+Kentucky,KY,N,45,230,43
+Kentucky,KY,N,60,172,32
+Kentucky,KY,N,75,138,26
+Kentucky,KY,N,90,127,24
+Kentucky,KY,NE,0,459,85
+Kentucky,KY,NE,15,408,76
+Kentucky,KY,NE,30,347,65
+Kentucky,KY,NE,45,288,54
+Kentucky,KY,NE,60,241,45
+Kentucky,KY,NE,75,205,38
+Kentucky,KY,NE,90,176,33
+Kentucky,KY,E,0,459,85
+Kentucky,KY,E,15,455,85
+Kentucky,KY,E,30,436,81
+Kentucky,KY,E,45,405,75
+Kentucky,KY,E,60,365,68
+Kentucky,KY,E,75,320,60
+Kentucky,KY,E,90,272,51
+Kentucky,KY,SE,0,459,85
+Kentucky,KY,SE,15,497,93
+Kentucky,KY,SE,30,509,95
+Kentucky,KY,SE,45,495,92
+Kentucky,KY,SE,60,459,85
+Kentucky,KY,SE,75,405,75
+Kentucky,KY,SE,90,336,63
+Kentucky,KY,S,0,459,85
+Kentucky,KY,S,15,512,95
+Kentucky,KY,S,30,537,100
+Kentucky,KY,S,45,529,99
+Kentucky,KY,S,60,492,92
+Kentucky,KY,S,75,430,80
+Kentucky,KY,S,90,346,64
+Kentucky,KY,SW,0,459,85
+Kentucky,KY,SW,15,494,92
+Kentucky,KY,SW,30,505,94
+Kentucky,KY,SW,45,489,91
+Kentucky,KY,SW,60,452,84
+Kentucky,KY,SW,75,398,74
+Kentucky,KY,SW,90,330,61
+Kentucky,KY,W,0,459,85
+Kentucky,KY,W,15,452,84
+Kentucky,KY,W,30,431,80
+Kentucky,KY,W,45,398,74
+Kentucky,KY,W,60,359,67
+Kentucky,KY,W,75,314,58
+Kentucky,KY,W,90,266,50
+Kentucky,KY,NW,0,459,85
+Kentucky,KY,NW,15,406,76
+Kentucky,KY,NW,30,344,64
+Kentucky,KY,NW,45,285,53
+Kentucky,KY,NW,60,237,44
+Kentucky,KY,NW,75,202,38
+Kentucky,KY,NW,90,174,32
+Louisiana,LA,N,0,520,90
+Louisiana,LA,N,15,452,78
+Louisiana,LA,N,30,363,63
+Louisiana,LA,N,45,275,47
+Louisiana,LA,N,60,205,35
+Louisiana,LA,N,75,155,27
+Louisiana,LA,N,90,136,23
+Louisiana,LA,NE,0,520,90
+Louisiana,LA,NE,15,472,82
+Louisiana,LA,NE,30,408,70
+Louisiana,LA,NE,45,339,59
+Louisiana,LA,NE,60,280,48
+Louisiana,LA,NE,75,233,40
+Louisiana,LA,NE,90,196,34
+Louisiana,LA,E,0,520,90
+Louisiana,LA,E,15,514,89
+Louisiana,LA,E,30,489,84
+Louisiana,LA,E,45,449,78
+Louisiana,LA,E,60,401,69
+Louisiana,LA,E,75,347,60
+Louisiana,LA,E,90,292,50
+Louisiana,LA,SE,0,520,90
+Louisiana,LA,SE,15,551,95
+Louisiana,LA,SE,30,554,96
+Louisiana,LA,SE,45,528,91
+Louisiana,LA,SE,60,479,83
+Louisiana,LA,SE,75,413,71
+Louisiana,LA,SE,90,336,58
+Louisiana,LA,S,0,520,90
+Louisiana,LA,S,15,566,98
+Louisiana,LA,S,30,579,100
+Louisiana,LA,S,45,558,96
+Louisiana,LA,S,60,506,87
+Louisiana,LA,S,75,427,74
+Louisiana,LA,S,90,331,57
+Louisiana,LA,SW,0,520,90
+Louisiana,LA,SW,15,550,95
+Louisiana,LA,SW,30,552,95
+Louisiana,LA,SW,45,526,91
+Louisiana,LA,SW,60,478,83
+Louisiana,LA,SW,75,413,71
+Louisiana,LA,SW,90,338,58
+Louisiana,LA,W,0,520,90
+Louisiana,LA,W,15,512,88
+Louisiana,LA,W,30,486,84
+Louisiana,LA,W,45,445,77
+Louisiana,LA,W,60,397,69
+Louisiana,LA,W,75,344,59
+Louisiana,LA,W,90,290,50
+Louisiana,LA,NW,0,520,90
+Louisiana,LA,NW,15,471,81
+Louisiana,LA,NW,30,404,70
+Louisiana,LA,NW,45,334,58
+Louisiana,LA,NW,60,273,47
+Louisiana,LA,NW,75,226,39
+Louisiana,LA,NW,90,192,33
+Maine,ME,N,0,443,82
+Maine,ME,N,15,364,67
+Maine,ME,N,30,284,53
+Maine,ME,N,45,214,40
+Maine,ME,N,60,160,30
+Maine,ME,N,75,136,25
+Maine,ME,N,90,127,24
+Maine,ME,NE,0,443,82
+Maine,ME,NE,15,387,72
+Maine,ME,NE,30,326,60
+Maine,ME,NE,45,272,50
+Maine,ME,NE,60,230,43
+Maine,ME,NE,75,198,37
+Maine,ME,NE,90,173,32
+Maine,ME,E,0,443,82
+Maine,ME,E,15,439,81
+Maine,ME,E,30,422,78
+Maine,ME,E,45,395,73
+Maine,ME,E,60,359,66
+Maine,ME,E,75,318,59
+Maine,ME,E,90,272,50
+Maine,ME,SE,0,443,82
+Maine,ME,SE,15,486,90
+Maine,ME,SE,30,505,94
+Maine,ME,SE,45,498,92
+Maine,ME,SE,60,469,87
+Maine,ME,SE,75,419,78
+Maine,ME,SE,90,353,65
+Maine,ME,S,0,443,82
+Maine,ME,S,15,506,94
+Maine,ME,S,30,539,100
+Maine,ME,S,45,540,100
+Maine,ME,S,60,512,95
+Maine,ME,S,75,456,84
+Maine,ME,S,90,376,70
+Maine,ME,SW,0,443,82
+Maine,ME,SW,15,486,90
+Maine,ME,SW,30,505,94
+Maine,ME,SW,45,498,92
+Maine,ME,SW,60,467,86
+Maine,ME,SW,75,418,77
+Maine,ME,SW,90,352,65
+Maine,ME,W,0,443,82
+Maine,ME,W,15,438,81
+Maine,ME,W,30,421,78
+Maine,ME,W,45,394,73
+Maine,ME,W,60,359,66
+Maine,ME,W,75,318,59
+Maine,ME,W,90,272,50
+Maine,ME,NW,0,443,82
+Maine,ME,NW,15,387,72
+Maine,ME,NW,30,325,60
+Maine,ME,NW,45,271,50
+Maine,ME,NW,60,230,43
+Maine,ME,NW,75,199,37
+Maine,ME,NW,90,173,32
+Maryland,MD,N,0,478,85
+Maryland,MD,N,15,399,71
+Maryland,MD,N,30,312,55
+Maryland,MD,N,45,236,42
+Maryland,MD,N,60,174,31
+Maryland,MD,N,75,141,25
+Maryland,MD,N,90,130,23
+Maryland,MD,NE,0,478,85
+Maryland,MD,NE,15,424,75
+Maryland,MD,NE,30,361,64
+Maryland,MD,NE,45,300,53
+Maryland,MD,NE,60,251,44
+Maryland,MD,NE,75,214,38
+Maryland,MD,NE,90,184,33
+Maryland,MD,E,0,478,85
+Maryland,MD,E,15,476,84
+Maryland,MD,E,30,458,81
+Maryland,MD,E,45,427,76
+Maryland,MD,E,60,386,68
+Maryland,MD,E,75,339,60
+Maryland,MD,E,90,288,51
+Maryland,MD,SE,0,478,85
+Maryland,MD,SE,15,521,92
+Maryland,MD,SE,30,537,95
+Maryland,MD,SE,45,524,93
+Maryland,MD,SE,60,487,86
+Maryland,MD,SE,75,430,76
+Maryland,MD,SE,90,358,63
+Maryland,MD,S,0,478,85
+Maryland,MD,S,15,537,95
+Maryland,MD,S,30,565,100
+Maryland,MD,S,45,558,99
+Maryland,MD,S,60,520,92
+Maryland,MD,S,75,455,81
+Maryland,MD,S,90,367,65
+Maryland,MD,SW,0,478,85
+Maryland,MD,SW,15,516,91
+Maryland,MD,SW,30,529,94
+Maryland,MD,SW,45,513,91
+Maryland,MD,SW,60,475,84
+Maryland,MD,SW,75,418,74
+Maryland,MD,SW,90,347,61
+Maryland,MD,W,0,478,85
+Maryland,MD,W,15,469,83
+Maryland,MD,W,30,447,79
+Maryland,MD,W,45,412,73
+Maryland,MD,W,60,371,66
+Maryland,MD,W,75,325,58
+Maryland,MD,W,90,276,49
+Maryland,MD,NW,0,478,85
+Maryland,MD,NW,15,420,74
+Maryland,MD,NW,30,353,62
+Maryland,MD,NW,45,291,52
+Maryland,MD,NW,60,243,43
+Maryland,MD,NW,75,207,37
+Maryland,MD,NW,90,179,32
+Massachusetts,MA,N,0,432,83
+Massachusetts,MA,N,15,356,68
+Massachusetts,MA,N,30,279,54
+Massachusetts,MA,N,45,211,40
+Massachusetts,MA,N,60,157,30
+Massachusetts,MA,N,75,132,25
+Massachusetts,MA,N,90,122,23
+Massachusetts,MA,NE,0,432,83
+Massachusetts,MA,NE,15,380,73
+Massachusetts,MA,NE,30,322,62
+Massachusetts,MA,NE,45,269,52
+Massachusetts,MA,NE,60,227,44
+Massachusetts,MA,NE,75,195,37
+Massachusetts,MA,NE,90,169,32
+Massachusetts,MA,E,0,432,83
+Massachusetts,MA,E,15,429,82
+Massachusetts,MA,E,30,414,79
+Massachusetts,MA,E,45,387,74
+Massachusetts,MA,E,60,352,68
+Massachusetts,MA,E,75,311,60
+Massachusetts,MA,E,90,266,51
+Massachusetts,MA,SE,0,432,83
+Massachusetts,MA,SE,15,474,91
+Massachusetts,MA,SE,30,492,94
+Massachusetts,MA,SE,45,483,93
+Massachusetts,MA,SE,60,453,87
+Massachusetts,MA,SE,75,404,78
+Massachusetts,MA,SE,90,339,65
+Massachusetts,MA,S,0,432,83
+Massachusetts,MA,S,15,490,94
+Massachusetts,MA,S,30,521,100
+Massachusetts,MA,S,45,519,100
+Massachusetts,MA,S,60,489,94
+Massachusetts,MA,S,75,433,83
+Massachusetts,MA,S,90,355,68
+Massachusetts,MA,SW,0,432,83
+Massachusetts,MA,SW,15,471,90
+Massachusetts,MA,SW,30,486,93
+Massachusetts,MA,SW,45,476,91
+Massachusetts,MA,SW,60,445,85
+Massachusetts,MA,SW,75,396,76
+Massachusetts,MA,SW,90,332,64
+Massachusetts,MA,W,0,432,83
+Massachusetts,MA,W,15,425,82
+Massachusetts,MA,W,30,407,78
+Massachusetts,MA,W,45,379,73
+Massachusetts,MA,W,60,344,66
+Massachusetts,MA,W,75,303,58
+Massachusetts,MA,W,90,259,50
+Massachusetts,MA,NW,0,432,83
+Massachusetts,MA,NW,15,377,72
+Massachusetts,MA,NW,30,317,61
+Massachusetts,MA,NW,45,263,50
+Massachusetts,MA,NW,60,222,43
+Massachusetts,MA,NW,75,191,37
+Massachusetts,MA,NW,90,167,32
+Michigan,MI,N,0,419,85
+Michigan,MI,N,15,353,72
+Michigan,MI,N,30,282,57
+Michigan,MI,N,45,217,44
+Michigan,MI,N,60,163,33
+Michigan,MI,N,75,136,28
+Michigan,MI,N,90,124,25
+Michigan,MI,NE,0,419,85
+Michigan,MI,NE,15,374,76
+Michigan,MI,NE,30,321,65
+Michigan,MI,NE,45,271,55
+Michigan,MI,NE,60,229,47
+Michigan,MI,NE,75,197,40
+Michigan,MI,NE,90,170,35
+Michigan,MI,E,0,419,85
+Michigan,MI,E,15,417,85
+Michigan,MI,E,30,402,82
+Michigan,MI,E,45,376,77
+Michigan,MI,E,60,341,69
+Michigan,MI,E,75,301,61
+Michigan,MI,E,90,256,52
+Michigan,MI,SE,0,419,85
+Michigan,MI,SE,15,454,92
+Michigan,MI,SE,30,468,95
+Michigan,MI,SE,45,456,93
+Michigan,MI,SE,60,426,87
+Michigan,MI,SE,75,377,77
+Michigan,MI,SE,90,316,64
+Michigan,MI,S,0,419,85
+Michigan,MI,S,15,468,95
+Michigan,MI,S,30,491,100
+Michigan,MI,S,45,485,99
+Michigan,MI,S,60,453,92
+Michigan,MI,S,75,398,81
+Michigan,MI,S,90,323,66
+Michigan,MI,SW,0,419,85
+Michigan,MI,SW,15,451,92
+Michigan,MI,SW,30,462,94
+Michigan,MI,SW,45,448,91
+Michigan,MI,SW,60,416,85
+Michigan,MI,SW,75,368,75
+Michigan,MI,SW,90,308,63
+Michigan,MI,W,0,419,85
+Michigan,MI,W,15,412,84
+Michigan,MI,W,30,394,80
+Michigan,MI,W,45,365,74
+Michigan,MI,W,60,330,67
+Michigan,MI,W,75,291,59
+Michigan,MI,W,90,248,51
+Michigan,MI,NW,0,419,85
+Michigan,MI,NW,15,371,76
+Michigan,MI,NW,30,315,64
+Michigan,MI,NW,45,263,54
+Michigan,MI,NW,60,223,45
+Michigan,MI,NW,75,192,39
+Michigan,MI,NW,90,166,34
+Minnesota,MN,N,0,434,82
+Minnesota,MN,N,15,355,67
+Minnesota,MN,N,30,278,52
+Minnesota,MN,N,45,211,40
+Minnesota,MN,N,60,159,30
+Minnesota,MN,N,75,137,26
+Minnesota,MN,N,90,127,24
+Minnesota,MN,NE,0,434,82
+Minnesota,MN,NE,15,380,71
+Minnesota,MN,NE,30,322,61
+Minnesota,MN,NE,45,270,51
+Minnesota,MN,NE,60,229,43
+Minnesota,MN,NE,75,198,37
+Minnesota,MN,NE,90,173,33
+Minnesota,MN,E,0,434,82
+Minnesota,MN,E,15,432,81
+Minnesota,MN,E,30,418,79
+Minnesota,MN,E,45,393,74
+Minnesota,MN,E,60,359,67
+Minnesota,MN,E,75,318,60
+Minnesota,MN,E,90,273,51
+Minnesota,MN,SE,0,434,82
+Minnesota,MN,SE,15,479,90
+Minnesota,MN,SE,30,500,94
+Minnesota,MN,SE,45,495,93
+Minnesota,MN,SE,60,466,88
+Minnesota,MN,SE,75,418,79
+Minnesota,MN,SE,90,354,67
+Minnesota,MN,S,0,434,82
+Minnesota,MN,S,15,496,93
+Minnesota,MN,S,30,530,100
+Minnesota,MN,S,45,532,100
+Minnesota,MN,S,60,505,95
+Minnesota,MN,S,75,451,85
+Minnesota,MN,S,90,374,70
+Minnesota,MN,SW,0,434,82
+Minnesota,MN,SW,15,475,89
+Minnesota,MN,SW,30,494,93
+Minnesota,MN,SW,45,486,91
+Minnesota,MN,SW,60,457,86
+Minnesota,MN,SW,75,408,77
+Minnesota,MN,SW,90,344,65
+Minnesota,MN,W,0,434,82
+Minnesota,MN,W,15,428,80
+Minnesota,MN,W,30,411,77
+Minnesota,MN,W,45,383,72
+Minnesota,MN,W,60,349,66
+Minnesota,MN,W,75,309,58
+Minnesota,MN,W,90,264,50
+Minnesota,MN,NW,0,434,82
+Minnesota,MN,NW,15,377,71
+Minnesota,MN,NW,30,317,60
+Minnesota,MN,NW,45,265,50
+Minnesota,MN,NW,60,225,42
+Minnesota,MN,NW,75,195,37
+Minnesota,MN,NW,90,171,32
+Mississippi,MS,N,0,518,88
+Mississippi,MS,N,15,444,76
+Mississippi,MS,N,30,352,60
+Mississippi,MS,N,45,266,45
+Mississippi,MS,N,60,196,33
+Mississippi,MS,N,75,147,25
+Mississippi,MS,N,90,131,22
+Mississippi,MS,NE,0,518,88
+Mississippi,MS,NE,15,467,80
+Mississippi,MS,NE,30,401,68
+Mississippi,MS,NE,45,332,57
+Mississippi,MS,NE,60,273,47
+Mississippi,MS,NE,75,227,39
+Mississippi,MS,NE,90,193,33
+Mississippi,MS,E,0,518,88
+Mississippi,MS,E,15,513,87
+Mississippi,MS,E,30,490,83
+Mississippi,MS,E,45,452,77
+Mississippi,MS,E,60,405,69
+Mississippi,MS,E,75,353,60
+Mississippi,MS,E,90,298,51
+Mississippi,MS,SE,0,518,88
+Mississippi,MS,SE,15,553,94
+Mississippi,MS,SE,30,560,95
+Mississippi,MS,SE,45,538,92
+Mississippi,MS,SE,60,492,84
+Mississippi,MS,SE,75,427,73
+Mississippi,MS,SE,90,350,60
+Mississippi,MS,S,0,518,88
+Mississippi,MS,S,15,569,97
+Mississippi,MS,S,30,587,100
+Mississippi,MS,S,45,569,97
+Mississippi,MS,S,60,520,89
+Mississippi,MS,S,75,442,75
+Mississippi,MS,S,90,345,59
+Mississippi,MS,SW,0,518,88
+Mississippi,MS,SW,15,551,94
+Mississippi,MS,SW,30,556,95
+Mississippi,MS,SW,45,532,91
+Mississippi,MS,SW,60,486,83
+Mississippi,MS,SW,75,422,72
+Mississippi,MS,SW,90,345,59
+Mississippi,MS,W,0,518,88
+Mississippi,MS,W,15,509,87
+Mississippi,MS,W,30,484,82
+Mississippi,MS,W,45,445,76
+Mississippi,MS,W,60,398,68
+Mississippi,MS,W,75,346,59
+Mississippi,MS,W,90,292,50
+Mississippi,MS,NW,0,518,88
+Mississippi,MS,NW,15,464,79
+Mississippi,MS,NW,30,397,68
+Mississippi,MS,NW,45,327,56
+Mississippi,MS,NW,60,268,46
+Mississippi,MS,NW,75,223,38
+Mississippi,MS,NW,90,190,32
+Missouri,MO,N,0,476,84
+Missouri,MO,N,15,396,70
+Missouri,MO,N,30,307,54
+Missouri,MO,N,45,231,41
+Missouri,MO,N,60,170,30
+Missouri,MO,N,75,137,24
+Missouri,MO,N,90,127,22
+Missouri,MO,NE,0,476,84
+Missouri,MO,NE,15,421,75
+Missouri,MO,NE,30,355,63
+Missouri,MO,NE,45,293,52
+Missouri,MO,NE,60,244,43
+Missouri,MO,NE,75,208,37
+Missouri,MO,NE,90,179,32
+Missouri,MO,E,0,476,84
+Missouri,MO,E,15,472,84
+Missouri,MO,E,30,453,80
+Missouri,MO,E,45,421,75
+Missouri,MO,E,60,381,67
+Missouri,MO,E,75,334,59
+Missouri,MO,E,90,284,50
+Missouri,MO,SE,0,476,84
+Missouri,MO,SE,15,518,92
+Missouri,MO,SE,30,534,95
+Missouri,MO,SE,45,521,92
+Missouri,MO,SE,60,485,86
+Missouri,MO,SE,75,428,76
+Missouri,MO,SE,90,357,63
+Missouri,MO,S,0,476,84
+Missouri,MO,S,15,536,95
+Missouri,MO,S,30,565,100
+Missouri,MO,S,45,558,99
+Missouri,MO,S,60,522,92
+Missouri,MO,S,75,457,81
+Missouri,MO,S,90,369,65
+Missouri,MO,SW,0,476,84
+Missouri,MO,SW,15,516,91
+Missouri,MO,SW,30,530,94
+Missouri,MO,SW,45,516,91
+Missouri,MO,SW,60,478,85
+Missouri,MO,SW,75,422,75
+Missouri,MO,SW,90,351,62
+Missouri,MO,W,0,476,84
+Missouri,MO,W,15,469,83
+Missouri,MO,W,30,448,79
+Missouri,MO,W,45,415,73
+Missouri,MO,W,60,375,66
+Missouri,MO,W,75,329,58
+Missouri,MO,W,90,279,49
+Missouri,MO,NW,0,476,84
+Missouri,MO,NW,15,419,74
+Missouri,MO,NW,30,353,62
+Missouri,MO,NW,45,291,52
+Missouri,MO,NW,60,242,43
+Missouri,MO,NW,75,206,36
+Missouri,MO,NW,90,178,32
+Montana,MT,N,0,457,80
+Montana,MT,N,15,371,65
+Montana,MT,N,30,287,50
+Montana,MT,N,45,213,37
+Montana,MT,N,60,159,28
+Montana,MT,N,75,138,24
+Montana,MT,N,90,129,23
+Montana,MT,NE,0,457,80
+Montana,MT,NE,15,401,70
+Montana,MT,NE,30,341,60
+Montana,MT,NE,45,287,50
+Montana,MT,NE,60,245,43
+Montana,MT,NE,75,212,37
+Montana,MT,NE,90,185,33
+Montana,MT,E,0,457,80
+Montana,MT,E,15,459,81
+Montana,MT,E,30,448,79
+Montana,MT,E,45,423,74
+Montana,MT,E,60,388,68
+Montana,MT,E,75,345,61
+Montana,MT,E,90,296,52
+Montana,MT,SE,0,457,80
+Montana,MT,SE,15,510,90
+Montana,MT,SE,30,537,94
+Montana,MT,SE,45,534,94
+Montana,MT,SE,60,505,89
+Montana,MT,SE,75,454,80
+Montana,MT,SE,90,384,67
+Montana,MT,S,0,457,80
+Montana,MT,S,15,527,93
+Montana,MT,S,30,565,99
+Montana,MT,S,45,569,100
+Montana,MT,S,60,541,95
+Montana,MT,S,75,485,85
+Montana,MT,S,90,402,71
+Montana,MT,SW,0,457,80
+Montana,MT,SW,15,501,88
+Montana,MT,SW,30,521,92
+Montana,MT,SW,45,513,90
+Montana,MT,SW,60,483,85
+Montana,MT,SW,75,432,76
+Montana,MT,SW,90,365,64
+Montana,MT,W,0,457,80
+Montana,MT,W,15,447,79
+Montana,MT,W,30,426,75
+Montana,MT,W,45,396,70
+Montana,MT,W,60,360,63
+Montana,MT,W,75,318,56
+Montana,MT,W,90,273,48
+Montana,MT,NW,0,457,80
+Montana,MT,NW,15,391,69
+Montana,MT,NW,30,323,57
+Montana,MT,NW,45,266,47
+Montana,MT,NW,60,225,40
+Montana,MT,NW,75,196,34
+Montana,MT,NW,90,173,30
+Nebraska,NE,N,0,472,83
+Nebraska,NE,N,15,389,69
+Nebraska,NE,N,30,302,53
+Nebraska,NE,N,45,226,40
+Nebraska,NE,N,60,167,29
+Nebraska,NE,N,75,138,24
+Nebraska,NE,N,90,128,23
+Nebraska,NE,NE,0,472,83
+Nebraska,NE,NE,15,414,73
+Nebraska,NE,NE,30,348,61
+Nebraska,NE,NE,45,288,51
+Nebraska,NE,NE,60,241,43
+Nebraska,NE,NE,75,207,37
+Nebraska,NE,NE,90,180,32
+Nebraska,NE,E,0,472,83
+Nebraska,NE,E,15,467,82
+Nebraska,NE,E,30,449,79
+Nebraska,NE,E,45,419,74
+Nebraska,NE,E,60,380,67
+Nebraska,NE,E,75,336,59
+Nebraska,NE,E,90,287,51
+Nebraska,NE,SE,0,472,83
+Nebraska,NE,SE,15,516,91
+Nebraska,NE,SE,30,534,94
+Nebraska,NE,SE,45,523,92
+Nebraska,NE,SE,60,489,86
+Nebraska,NE,SE,75,435,77
+Nebraska,NE,SE,90,365,64
+Nebraska,NE,S,0,472,83
+Nebraska,NE,S,15,535,94
+Nebraska,NE,S,30,567,100
+Nebraska,NE,S,45,564,99
+Nebraska,NE,S,60,531,94
+Nebraska,NE,S,75,468,83
+Nebraska,NE,S,90,381,67
+Nebraska,NE,SW,0,472,83
+Nebraska,NE,SW,15,515,91
+Nebraska,NE,SW,30,533,94
+Nebraska,NE,SW,45,521,92
+Nebraska,NE,SW,60,487,86
+Nebraska,NE,SW,75,432,76
+Nebraska,NE,SW,90,361,64
+Nebraska,NE,W,0,472,83
+Nebraska,NE,W,15,467,82
+Nebraska,NE,W,30,448,79
+Nebraska,NE,W,45,418,74
+Nebraska,NE,W,60,379,67
+Nebraska,NE,W,75,334,59
+Nebraska,NE,W,90,285,50
+Nebraska,NE,NW,0,472,83
+Nebraska,NE,NW,15,414,73
+Nebraska,NE,NW,30,349,62
+Nebraska,NE,NW,45,290,51
+Nebraska,NE,NW,60,243,43
+Nebraska,NE,NW,75,209,37
+Nebraska,NE,NW,90,181,32
+Nevada,NV,N,0,594,84
+Nevada,NV,N,15,491,70
+Nevada,NV,N,30,372,53
+Nevada,NV,N,45,272,39
+Nevada,NV,N,60,192,27
+Nevada,NV,N,75,144,20
+Nevada,NV,N,90,135,19
+Nevada,NV,NE,0,594,84
+Nevada,NV,NE,15,528,75
+Nevada,NV,NE,30,447,63
+Nevada,NV,NE,45,368,52
+Nevada,NV,NE,60,304,43
+Nevada,NV,NE,75,256,36
+Nevada,NV,NE,90,220,31
+Nevada,NV,E,0,594,84
+Nevada,NV,E,15,596,85
+Nevada,NV,E,30,577,82
+Nevada,NV,E,45,539,76
+Nevada,NV,E,60,490,70
+Nevada,NV,E,75,432,61
+Nevada,NV,E,90,367,52
+Nevada,NV,SE,0,594,84
+Nevada,NV,SE,15,652,92
+Nevada,NV,SE,30,675,96
+Nevada,NV,SE,45,660,94
+Nevada,NV,SE,60,615,87
+Nevada,NV,SE,75,543,77
+Nevada,NV,SE,90,450,64
+Nevada,NV,S,0,594,84
+Nevada,NV,S,15,670,95
+Nevada,NV,S,30,705,100
+Nevada,NV,S,45,696,99
+Nevada,NV,S,60,646,92
+Nevada,NV,S,75,560,79
+Nevada,NV,S,90,445,63
+Nevada,NV,SW,0,594,84
+Nevada,NV,SW,15,641,91
+Nevada,NV,SW,30,655,93
+Nevada,NV,SW,45,634,90
+Nevada,NV,SW,60,584,83
+Nevada,NV,SW,75,512,73
+Nevada,NV,SW,90,424,60
+Nevada,NV,W,0,594,84
+Nevada,NV,W,15,579,82
+Nevada,NV,W,30,548,78
+Nevada,NV,W,45,504,71
+Nevada,NV,W,60,453,64
+Nevada,NV,W,75,397,56
+Nevada,NV,W,90,338,48
+Nevada,NV,NW,0,594,84
+Nevada,NV,NW,15,516,73
+Nevada,NV,NW,30,426,60
+Nevada,NV,NW,45,343,49
+Nevada,NV,NW,60,280,40
+Nevada,NV,NW,75,236,33
+Nevada,NV,NW,90,204,29
+New Hampshire,NH,N,0,429,81
+New Hampshire,NH,N,15,352,67
+New Hampshire,NH,N,30,276,52
+New Hampshire,NH,N,45,212,40
+New Hampshire,NH,N,60,160,30
+New Hampshire,NH,N,75,137,26
+New Hampshire,NH,N,90,129,24
+New Hampshire,NH,NE,0,429,81
+New Hampshire,NH,NE,15,377,72
+New Hampshire,NH,NE,30,319,61
+New Hampshire,NH,NE,45,271,51
+New Hampshire,NH,NE,60,232,44
+New Hampshire,NH,NE,75,203,39
+New Hampshire,NH,NE,90,179,34
+New Hampshire,NH,E,0,429,81
+New Hampshire,NH,E,15,427,81
+New Hampshire,NH,E,30,413,78
+New Hampshire,NH,E,45,392,74
+New Hampshire,NH,E,60,363,69
+New Hampshire,NH,E,75,325,62
+New Hampshire,NH,E,90,282,54
+New Hampshire,NH,SE,0,429,81
+New Hampshire,NH,SE,15,472,90
+New Hampshire,NH,SE,30,491,93
+New Hampshire,NH,SE,45,491,93
+New Hampshire,NH,SE,60,468,89
+New Hampshire,NH,SE,75,424,80
+New Hampshire,NH,SE,90,362,69
+New Hampshire,NH,S,0,429,81
+New Hampshire,NH,S,15,488,93
+New Hampshire,NH,S,30,520,99
+New Hampshire,NH,S,45,527,100
+New Hampshire,NH,S,60,505,96
+New Hampshire,NH,S,75,455,86
+New Hampshire,NH,S,90,379,72
+New Hampshire,NH,SW,0,429,81
+New Hampshire,NH,SW,15,468,89
+New Hampshire,NH,SW,30,484,92
+New Hampshire,NH,SW,45,482,91
+New Hampshire,NH,SW,60,457,87
+New Hampshire,NH,SW,75,413,78
+New Hampshire,NH,SW,90,352,67
+New Hampshire,NH,W,0,429,81
+New Hampshire,NH,W,15,422,80
+New Hampshire,NH,W,30,404,77
+New Hampshire,NH,W,45,381,72
+New Hampshire,NH,W,60,351,67
+New Hampshire,NH,W,75,314,60
+New Hampshire,NH,W,90,272,52
+New Hampshire,NH,NW,0,429,81
+New Hampshire,NH,NW,15,373,71
+New Hampshire,NH,NW,30,313,59
+New Hampshire,NH,NW,45,264,50
+New Hampshire,NH,NW,60,226,43
+New Hampshire,NH,NW,75,198,38
+New Hampshire,NH,NW,90,175,33
+New Jersey,NJ,N,0,446,84
+New Jersey,NJ,N,15,370,70
+New Jersey,NJ,N,30,290,55
+New Jersey,NJ,N,45,219,41
+New Jersey,NJ,N,60,162,30
+New Jersey,NJ,N,75,133,25
+New Jersey,NJ,N,90,123,23
+New Jersey,NJ,NE,0,446,84
+New Jersey,NJ,NE,15,394,74
+New Jersey,NJ,NE,30,335,63
+New Jersey,NJ,NE,45,278,52
+New Jersey,NJ,NE,60,233,44
+New Jersey,NJ,NE,75,199,37
+New Jersey,NJ,NE,90,171,32
+New Jersey,NJ,E,0,446,84
+New Jersey,NJ,E,15,444,83
+New Jersey,NJ,E,30,428,80
+New Jersey,NJ,E,45,398,75
+New Jersey,NJ,E,60,360,68
+New Jersey,NJ,E,75,316,59
+New Jersey,NJ,E,90,268,50
+New Jersey,NJ,SE,0,446,84
+New Jersey,NJ,SE,15,488,92
+New Jersey,NJ,SE,30,504,95
+New Jersey,NJ,SE,45,492,92
+New Jersey,NJ,SE,60,458,86
+New Jersey,NJ,SE,75,405,76
+New Jersey,NJ,SE,90,338,64
+New Jersey,NJ,S,0,446,84
+New Jersey,NJ,S,15,504,95
+New Jersey,NJ,S,30,532,100
+New Jersey,NJ,S,45,526,99
+New Jersey,NJ,S,60,492,92
+New Jersey,NJ,S,75,432,81
+New Jersey,NJ,S,90,351,66
+New Jersey,NJ,SW,0,446,84
+New Jersey,NJ,SW,15,484,91
+New Jersey,NJ,SW,30,497,93
+New Jersey,NJ,SW,45,483,91
+New Jersey,NJ,SW,60,448,84
+New Jersey,NJ,SW,75,395,74
+New Jersey,NJ,SW,90,329,62
+New Jersey,NJ,W,0,446,84
+New Jersey,NJ,W,15,438,82
+New Jersey,NJ,W,30,418,79
+New Jersey,NJ,W,45,386,73
+New Jersey,NJ,W,60,347,65
+New Jersey,NJ,W,75,304,57
+New Jersey,NJ,W,90,259,49
+New Jersey,NJ,NW,0,446,84
+New Jersey,NJ,NW,15,391,73
+New Jersey,NJ,NW,30,329,62
+New Jersey,NJ,NW,45,271,51
+New Jersey,NJ,NW,60,226,42
+New Jersey,NJ,NW,75,193,36
+New Jersey,NJ,NW,90,167,31
+New Mexico,NM,N,0,604,85
+New Mexico,NM,N,15,503,71
+New Mexico,NM,N,30,385,54
+New Mexico,NM,N,45,286,40
+New Mexico,NM,N,60,204,29
+New Mexico,NM,N,75,154,22
+New Mexico,NM,N,90,142,20
+New Mexico,NM,NE,0,604,85
+New Mexico,NM,NE,15,541,76
+New Mexico,NM,NE,30,464,65
+New Mexico,NM,NE,45,386,54
+New Mexico,NM,NE,60,321,45
+New Mexico,NM,NE,75,270,38
+New Mexico,NM,NE,90,232,33
+New Mexico,NM,E,0,604,85
+New Mexico,NM,E,15,609,86
+New Mexico,NM,E,30,592,83
+New Mexico,NM,E,45,555,78
+New Mexico,NM,E,60,506,71
+New Mexico,NM,E,75,446,63
+New Mexico,NM,E,90,380,53
+New Mexico,NM,SE,0,604,85
+New Mexico,NM,SE,15,663,93
+New Mexico,NM,SE,30,686,96
+New Mexico,NM,SE,45,671,94
+New Mexico,NM,SE,60,624,88
+New Mexico,NM,SE,75,550,77
+New Mexico,NM,SE,90,456,64
+New Mexico,NM,S,0,604,85
+New Mexico,NM,S,15,678,95
+New Mexico,NM,S,30,711,100
+New Mexico,NM,S,45,699,98
+New Mexico,NM,S,60,648,91
+New Mexico,NM,S,75,561,79
+New Mexico,NM,S,90,445,63
+New Mexico,NM,SW,0,604,85
+New Mexico,NM,SW,15,648,91
+New Mexico,NM,SW,30,659,93
+New Mexico,NM,SW,45,636,89
+New Mexico,NM,SW,60,585,82
+New Mexico,NM,SW,75,511,72
+New Mexico,NM,SW,90,422,59
+New Mexico,NM,W,0,604,85
+New Mexico,NM,W,15,587,83
+New Mexico,NM,W,30,555,78
+New Mexico,NM,W,45,508,71
+New Mexico,NM,W,60,456,64
+New Mexico,NM,W,75,398,56
+New Mexico,NM,W,90,338,48
+New Mexico,NM,NW,0,604,85
+New Mexico,NM,NW,15,526,74
+New Mexico,NM,NW,30,435,61
+New Mexico,NM,NW,45,351,49
+New Mexico,NM,NW,60,286,40
+New Mexico,NM,NW,75,240,34
+New Mexico,NM,NW,90,207,29
+New York,NY,N,0,437,84
+New York,NY,N,15,363,70
+New York,NY,N,30,284,55
+New York,NY,N,45,213,41
+New York,NY,N,60,156,30
+New York,NY,N,75,127,24
+New York,NY,N,90,116,22
+New York,NY,NE,0,437,84
+New York,NY,NE,15,386,74
+New York,NY,NE,30,328,63
+New York,NY,NE,45,269,52
+New York,NY,NE,60,223,43
+New York,NY,NE,75,188,36
+New York,NY,NE,90,160,31
+New York,NY,E,0,437,84
+New York,NY,E,15,434,83
+New York,NY,E,30,418,80
+New York,NY,E,45,384,74
+New York,NY,E,60,344,66
+New York,NY,E,75,298,57
+New York,NY,E,90,250,48
+New York,NY,SE,0,437,84
+New York,NY,SE,15,477,92
+New York,NY,SE,30,493,95
+New York,NY,SE,45,476,91
+New York,NY,SE,60,438,84
+New York,NY,SE,75,383,74
+New York,NY,SE,90,315,60
+New York,NY,S,0,437,84
+New York,NY,S,15,493,95
+New York,NY,S,30,521,100
+New York,NY,S,45,510,98
+New York,NY,S,60,472,91
+New York,NY,S,75,410,79
+New York,NY,S,90,328,63
+New York,NY,SW,0,437,84
+New York,NY,SW,15,474,91
+New York,NY,SW,30,488,94
+New York,NY,SW,45,469,90
+New York,NY,SW,60,430,83
+New York,NY,SW,75,375,72
+New York,NY,SW,90,309,59
+New York,NY,W,0,437,84
+New York,NY,W,15,430,83
+New York,NY,W,30,411,79
+New York,NY,W,45,375,72
+New York,NY,W,60,334,64
+New York,NY,W,75,290,56
+New York,NY,W,90,243,47
+New York,NY,NW,0,437,84
+New York,NY,NW,15,383,74
+New York,NY,NW,30,323,62
+New York,NY,NW,45,263,50
+New York,NY,NW,60,217,42
+New York,NY,NW,75,183,35
+New York,NY,NW,90,157,30
+North Carolina,NC,N,0,492,86
+North Carolina,NC,N,15,415,73
+North Carolina,NC,N,30,324,57
+North Carolina,NC,N,45,245,43
+North Carolina,NC,N,60,180,31
+North Carolina,NC,N,75,141,25
+North Carolina,NC,N,90,129,23
+North Carolina,NC,NE,0,492,86
+North Carolina,NC,NE,15,440,77
+North Carolina,NC,NE,30,375,66
+North Carolina,NC,NE,45,311,54
+North Carolina,NC,NE,60,257,45
+North Carolina,NC,NE,75,216,38
+North Carolina,NC,NE,90,185,32
+North Carolina,NC,E,0,492,86
+North Carolina,NC,E,15,489,85
+North Carolina,NC,E,30,470,82
+North Carolina,NC,E,45,435,76
+North Carolina,NC,E,60,392,69
+North Carolina,NC,E,75,343,60
+North Carolina,NC,E,90,290,51
+North Carolina,NC,SE,0,492,86
+North Carolina,NC,SE,15,532,93
+North Carolina,NC,SE,30,545,95
+North Carolina,NC,SE,45,528,92
+North Carolina,NC,SE,60,488,85
+North Carolina,NC,SE,75,428,75
+North Carolina,NC,SE,90,354,62
+North Carolina,NC,S,0,492,86
+North Carolina,NC,S,15,547,96
+North Carolina,NC,S,30,572,100
+North Carolina,NC,S,45,561,98
+North Carolina,NC,S,60,519,91
+North Carolina,NC,S,75,450,79
+North Carolina,NC,S,90,358,63
+North Carolina,NC,SW,0,492,86
+North Carolina,NC,SW,15,527,92
+North Carolina,NC,SW,30,536,94
+North Carolina,NC,SW,45,516,90
+North Carolina,NC,SW,60,474,83
+North Carolina,NC,SW,75,414,72
+North Carolina,NC,SW,90,342,60
+North Carolina,NC,W,0,492,86
+North Carolina,NC,W,15,482,84
+North Carolina,NC,W,30,457,80
+North Carolina,NC,W,45,420,73
+North Carolina,NC,W,60,375,66
+North Carolina,NC,W,75,327,57
+North Carolina,NC,W,90,276,48
+North Carolina,NC,NW,0,492,86
+North Carolina,NC,NW,15,435,76
+North Carolina,NC,NW,30,366,64
+North Carolina,NC,NW,45,300,52
+North Carolina,NC,NW,60,247,43
+North Carolina,NC,NW,75,207,36
+North Carolina,NC,NW,90,178,31
+North Dakota,ND,N,0,442,79
+North Dakota,ND,N,15,355,63
+North Dakota,ND,N,30,275,49
+North Dakota,ND,N,45,207,37
+North Dakota,ND,N,60,158,28
+North Dakota,ND,N,75,138,25
+North Dakota,ND,N,90,129,23
+North Dakota,ND,NE,0,442,79
+North Dakota,ND,NE,15,382,68
+North Dakota,ND,NE,30,321,57
+North Dakota,ND,NE,45,269,48
+North Dakota,ND,NE,60,230,41
+North Dakota,ND,NE,75,201,36
+North Dakota,ND,NE,90,176,31
+North Dakota,ND,E,0,442,79
+North Dakota,ND,E,15,440,78
+North Dakota,ND,E,30,427,76
+North Dakota,ND,E,45,402,72
+North Dakota,ND,E,60,369,66
+North Dakota,ND,E,75,329,59
+North Dakota,ND,E,90,283,50
+North Dakota,ND,SE,0,442,79
+North Dakota,ND,SE,15,493,88
+North Dakota,ND,SE,30,519,92
+North Dakota,ND,SE,45,517,92
+North Dakota,ND,SE,60,490,87
+North Dakota,ND,SE,75,443,79
+North Dakota,ND,SE,90,377,67
+North Dakota,ND,S,0,442,79
+North Dakota,ND,S,15,514,91
+North Dakota,ND,S,30,555,99
+North Dakota,ND,S,45,562,100
+North Dakota,ND,S,60,538,96
+North Dakota,ND,S,75,485,86
+North Dakota,ND,S,90,407,72
+North Dakota,ND,SW,0,442,79
+North Dakota,ND,SW,15,491,87
+North Dakota,ND,SW,30,516,92
+North Dakota,ND,SW,45,512,91
+North Dakota,ND,SW,60,486,86
+North Dakota,ND,SW,75,438,78
+North Dakota,ND,SW,90,373,66
+North Dakota,ND,W,0,442,79
+North Dakota,ND,W,15,438,78
+North Dakota,ND,W,30,423,75
+North Dakota,ND,W,45,397,71
+North Dakota,ND,W,60,364,65
+North Dakota,ND,W,75,325,58
+North Dakota,ND,W,90,280,50
+North Dakota,ND,NW,0,442,79
+North Dakota,ND,NW,15,380,68
+North Dakota,ND,NW,30,319,57
+North Dakota,ND,NW,45,266,47
+North Dakota,ND,NW,60,228,41
+North Dakota,ND,NW,75,199,35
+North Dakota,ND,NW,90,175,31
+Ohio,OH,N,0,438,85
+Ohio,OH,N,15,369,72
+Ohio,OH,N,30,292,57
+Ohio,OH,N,45,223,43
+Ohio,OH,N,60,168,33
+Ohio,OH,N,75,137,27
+Ohio,OH,N,90,126,25
+Ohio,OH,NE,0,438,85
+Ohio,OH,NE,15,389,76
+Ohio,OH,NE,30,331,65
+Ohio,OH,NE,45,276,54
+Ohio,OH,NE,60,232,45
+Ohio,OH,NE,75,198,39
+Ohio,OH,NE,90,171,33
+Ohio,OH,E,0,438,85
+Ohio,OH,E,15,433,84
+Ohio,OH,E,30,415,81
+Ohio,OH,E,45,385,75
+Ohio,OH,E,60,348,68
+Ohio,OH,E,75,306,60
+Ohio,OH,E,90,260,51
+Ohio,OH,SE,0,438,85
+Ohio,OH,SE,15,473,92
+Ohio,OH,SE,30,485,95
+Ohio,OH,SE,45,472,92
+Ohio,OH,SE,60,438,85
+Ohio,OH,SE,75,387,75
+Ohio,OH,SE,90,322,63
+Ohio,OH,S,0,438,85
+Ohio,OH,S,15,490,96
+Ohio,OH,S,30,513,100
+Ohio,OH,S,45,506,99
+Ohio,OH,S,60,473,92
+Ohio,OH,S,75,414,81
+Ohio,OH,S,90,335,65
+Ohio,OH,SW,0,438,85
+Ohio,OH,SW,15,473,92
+Ohio,OH,SW,30,485,95
+Ohio,OH,SW,45,471,92
+Ohio,OH,SW,60,437,85
+Ohio,OH,SW,75,386,75
+Ohio,OH,SW,90,322,63
+Ohio,OH,W,0,438,85
+Ohio,OH,W,15,433,84
+Ohio,OH,W,30,415,81
+Ohio,OH,W,45,385,75
+Ohio,OH,W,60,348,68
+Ohio,OH,W,75,306,60
+Ohio,OH,W,90,260,51
+Ohio,OH,NW,0,438,85
+Ohio,OH,NW,15,389,76
+Ohio,OH,NW,30,331,65
+Ohio,OH,NW,45,276,54
+Ohio,OH,NW,60,232,45
+Ohio,OH,NW,75,198,39
+Ohio,OH,NW,90,171,33
+Oklahoma,OK,N,0,526,86
+Oklahoma,OK,N,15,441,72
+Oklahoma,OK,N,30,342,56
+Oklahoma,OK,N,45,255,42
+Oklahoma,OK,N,60,185,30
+Oklahoma,OK,N,75,141,23
+Oklahoma,OK,N,90,130,21
+Oklahoma,OK,NE,0,526,86
+Oklahoma,OK,NE,15,465,76
+Oklahoma,OK,NE,30,392,64
+Oklahoma,OK,NE,45,321,52
+Oklahoma,OK,NE,60,264,43
+Oklahoma,OK,NE,75,222,36
+Oklahoma,OK,NE,90,191,31
+Oklahoma,OK,E,0,526,86
+Oklahoma,OK,E,15,519,85
+Oklahoma,OK,E,30,495,81
+Oklahoma,OK,E,45,457,74
+Oklahoma,OK,E,60,411,67
+Oklahoma,OK,E,75,360,59
+Oklahoma,OK,E,90,305,50
+Oklahoma,OK,SE,0,526,86
+Oklahoma,OK,SE,15,567,92
+Oklahoma,OK,SE,30,580,94
+Oklahoma,OK,SE,45,561,91
+Oklahoma,OK,SE,60,517,84
+Oklahoma,OK,SE,75,454,74
+Oklahoma,OK,SE,90,375,61
+Oklahoma,OK,S,0,526,86
+Oklahoma,OK,S,15,587,96
+Oklahoma,OK,S,30,614,100
+Oklahoma,OK,S,45,603,98
+Oklahoma,OK,S,60,558,91
+Oklahoma,OK,S,75,482,79
+Oklahoma,OK,S,90,382,62
+Oklahoma,OK,SW,0,526,86
+Oklahoma,OK,SW,15,569,93
+Oklahoma,OK,SW,30,582,95
+Oklahoma,OK,SW,45,564,92
+Oklahoma,OK,SW,60,521,85
+Oklahoma,OK,SW,75,457,74
+Oklahoma,OK,SW,90,377,61
+Oklahoma,OK,W,0,526,86
+Oklahoma,OK,W,15,521,85
+Oklahoma,OK,W,30,499,81
+Oklahoma,OK,W,45,462,75
+Oklahoma,OK,W,60,417,68
+Oklahoma,OK,W,75,365,59
+Oklahoma,OK,W,90,310,50
+Oklahoma,OK,NW,0,526,86
+Oklahoma,OK,NW,15,467,76
+Oklahoma,OK,NW,30,396,64
+Oklahoma,OK,NW,45,326,53
+Oklahoma,OK,NW,60,270,44
+Oklahoma,OK,NW,75,227,37
+Oklahoma,OK,NW,90,195,32
+Oregon,OR,N,0,418,84
+Oregon,OR,N,15,349,70
+Oregon,OR,N,30,276,55
+Oregon,OR,N,45,207,42
+Oregon,OR,N,60,153,31
+Oregon,OR,N,75,130,26
+Oregon,OR,N,90,120,24
+Oregon,OR,NE,0,418,84
+Oregon,OR,NE,15,366,73
+Oregon,OR,NE,30,309,62
+Oregon,OR,NE,45,257,52
+Oregon,OR,NE,60,218,44
+Oregon,OR,NE,75,189,38
+Oregon,OR,NE,90,165,33
+Oregon,OR,E,0,418,84
+Oregon,OR,E,15,411,83
+Oregon,OR,E,30,393,79
+Oregon,OR,E,45,367,74
+Oregon,OR,E,60,334,67
+Oregon,OR,E,75,296,59
+Oregon,OR,E,90,254,51
+Oregon,OR,SE,0,418,84
+Oregon,OR,SE,15,453,91
+Oregon,OR,SE,30,467,94
+Oregon,OR,SE,45,456,92
+Oregon,OR,SE,60,426,86
+Oregon,OR,SE,75,379,76
+Oregon,OR,SE,90,318,64
+Oregon,OR,S,0,418,84
+Oregon,OR,S,15,472,95
+Oregon,OR,S,30,498,100
+Oregon,OR,S,45,495,99
+Oregon,OR,S,60,465,93
+Oregon,OR,S,75,410,82
+Oregon,OR,S,90,334,67
+Oregon,OR,SW,0,418,84
+Oregon,OR,SW,15,458,92
+Oregon,OR,SW,30,476,96
+Oregon,OR,SW,45,469,94
+Oregon,OR,SW,60,440,88
+Oregon,OR,SW,75,393,79
+Oregon,OR,SW,90,331,66
+Oregon,OR,W,0,418,84
+Oregon,OR,W,15,418,84
+Oregon,OR,W,30,407,82
+Oregon,OR,W,45,383,77
+Oregon,OR,W,60,352,71
+Oregon,OR,W,75,313,63
+Oregon,OR,W,90,269,54
+Oregon,OR,NW,0,418,84
+Oregon,OR,NW,15,372,75
+Oregon,OR,NW,30,319,64
+Oregon,OR,NW,45,269,54
+Oregon,OR,NW,60,231,46
+Oregon,OR,NW,75,201,40
+Oregon,OR,NW,90,175,35
+Pennsylvania,PA,N,0,459,84
+Pennsylvania,PA,N,15,381,70
+Pennsylvania,PA,N,30,297,54
+Pennsylvania,PA,N,45,224,41
+Pennsylvania,PA,N,60,166,30
+Pennsylvania,PA,N,75,135,25
+Pennsylvania,PA,N,90,126,23
+Pennsylvania,PA,NE,0,459,84
+Pennsylvania,PA,NE,15,405,74
+Pennsylvania,PA,NE,30,343,63
+Pennsylvania,PA,NE,45,285,52
+Pennsylvania,PA,NE,60,239,44
+Pennsylvania,PA,NE,75,204,37
+Pennsylvania,PA,NE,90,176,32
+Pennsylvania,PA,E,0,459,84
+Pennsylvania,PA,E,15,455,83
+Pennsylvania,PA,E,30,438,80
+Pennsylvania,PA,E,45,408,75
+Pennsylvania,PA,E,60,370,68
+Pennsylvania,PA,E,75,325,59
+Pennsylvania,PA,E,90,277,51
+Pennsylvania,PA,SE,0,459,84
+Pennsylvania,PA,SE,15,500,91
+Pennsylvania,PA,SE,30,517,95
+Pennsylvania,PA,SE,45,505,92
+Pennsylvania,PA,SE,60,471,86
+Pennsylvania,PA,SE,75,417,76
+Pennsylvania,PA,SE,90,348,64
+Pennsylvania,PA,S,0,459,84
+Pennsylvania,PA,S,15,518,95
+Pennsylvania,PA,S,30,547,100
+Pennsylvania,PA,S,45,542,99
+Pennsylvania,PA,S,60,508,93
+Pennsylvania,PA,S,75,446,82
+Pennsylvania,PA,S,90,362,66
+Pennsylvania,PA,SW,0,459,84
+Pennsylvania,PA,SW,15,498,91
+Pennsylvania,PA,SW,30,513,94
+Pennsylvania,PA,SW,45,500,91
+Pennsylvania,PA,SW,60,465,85
+Pennsylvania,PA,SW,75,411,75
+Pennsylvania,PA,SW,90,343,63
+Pennsylvania,PA,W,0,459,84
+Pennsylvania,PA,W,15,452,83
+Pennsylvania,PA,W,30,432,79
+Pennsylvania,PA,W,45,401,73
+Pennsylvania,PA,W,60,362,66
+Pennsylvania,PA,W,75,318,58
+Pennsylvania,PA,W,90,271,50
+Pennsylvania,PA,NW,0,459,84
+Pennsylvania,PA,NW,15,403,74
+Pennsylvania,PA,NW,30,339,62
+Pennsylvania,PA,NW,45,280,51
+Pennsylvania,PA,NW,60,234,43
+Pennsylvania,PA,NW,75,200,37
+Pennsylvania,PA,NW,90,173,32
+Rhode Island,RI,N,0,454,84
+Rhode Island,RI,N,15,377,70
+Rhode Island,RI,N,30,294,54
+Rhode Island,RI,N,45,221,41
+Rhode Island,RI,N,60,162,30
+Rhode Island,RI,N,75,133,25
+Rhode Island,RI,N,90,124,23
+Rhode Island,RI,NE,0,454,84
+Rhode Island,RI,NE,15,398,74
+Rhode Island,RI,NE,30,334,62
+Rhode Island,RI,NE,45,276,51
+Rhode Island,RI,NE,60,230,43
+Rhode Island,RI,NE,75,197,36
+Rhode Island,RI,NE,90,171,32
+Rhode Island,RI,E,0,454,84
+Rhode Island,RI,E,15,447,83
+Rhode Island,RI,E,30,427,79
+Rhode Island,RI,E,45,395,73
+Rhode Island,RI,E,60,356,66
+Rhode Island,RI,E,75,313,58
+Rhode Island,RI,E,90,266,49
+Rhode Island,RI,SE,0,454,84
+Rhode Island,RI,SE,15,493,91
+Rhode Island,RI,SE,30,507,94
+Rhode Island,RI,SE,45,494,91
+Rhode Island,RI,SE,60,460,85
+Rhode Island,RI,SE,75,407,75
+Rhode Island,RI,SE,90,340,63
+Rhode Island,RI,S,0,454,84
+Rhode Island,RI,S,15,512,95
+Rhode Island,RI,S,30,541,100
+Rhode Island,RI,S,45,537,99
+Rhode Island,RI,S,60,503,93
+Rhode Island,RI,S,75,443,82
+Rhode Island,RI,S,90,359,66
+Rhode Island,RI,SW,0,454,84
+Rhode Island,RI,SW,15,495,91
+Rhode Island,RI,SW,30,511,94
+Rhode Island,RI,SW,45,500,92
+Rhode Island,RI,SW,60,466,86
+Rhode Island,RI,SW,75,413,76
+Rhode Island,RI,SW,90,345,64
+Rhode Island,RI,W,0,454,84
+Rhode Island,RI,W,15,450,83
+Rhode Island,RI,W,30,432,80
+Rhode Island,RI,W,45,401,74
+Rhode Island,RI,W,60,364,67
+Rhode Island,RI,W,75,320,59
+Rhode Island,RI,W,90,272,50
+Rhode Island,RI,NW,0,454,84
+Rhode Island,RI,NW,15,400,74
+Rhode Island,RI,NW,30,338,62
+Rhode Island,RI,NW,45,280,52
+Rhode Island,RI,NW,60,235,43
+Rhode Island,RI,NW,75,202,37
+Rhode Island,RI,NW,90,174,32
+South Carolina,SC,N,0,496,87
+South Carolina,SC,N,15,421,74
+South Carolina,SC,N,30,329,58
+South Carolina,SC,N,45,249,44
+South Carolina,SC,N,60,184,32
+South Carolina,SC,N,75,143,25
+South Carolina,SC,N,90,130,23
+South Carolina,SC,NE,0,496,87
+South Carolina,SC,NE,15,444,78
+South Carolina,SC,NE,30,379,66
+South Carolina,SC,NE,45,313,55
+South Carolina,SC,NE,60,257,45
+South Carolina,SC,NE,75,215,38
+South Carolina,SC,NE,90,183,32
+South Carolina,SC,E,0,496,87
+South Carolina,SC,E,15,492,86
+South Carolina,SC,E,30,470,82
+South Carolina,SC,E,45,434,76
+South Carolina,SC,E,60,389,68
+South Carolina,SC,E,75,338,59
+South Carolina,SC,E,90,285,50
+South Carolina,SC,SE,0,496,87
+South Carolina,SC,SE,15,534,93
+South Carolina,SC,SE,30,544,95
+South Carolina,SC,SE,45,525,92
+South Carolina,SC,SE,60,483,84
+South Carolina,SC,SE,75,422,74
+South Carolina,SC,SE,90,347,61
+South Carolina,SC,S,0,496,87
+South Carolina,SC,S,15,550,96
+South Carolina,SC,S,30,572,100
+South Carolina,SC,S,45,560,98
+South Carolina,SC,S,60,516,90
+South Carolina,SC,S,75,445,78
+South Carolina,SC,S,90,352,62
+South Carolina,SC,SW,0,496,87
+South Carolina,SC,SW,15,531,93
+South Carolina,SC,SW,30,539,94
+South Carolina,SC,SW,45,519,91
+South Carolina,SC,SW,60,476,83
+South Carolina,SC,SW,75,415,73
+South Carolina,SC,SW,90,341,60
+South Carolina,SC,W,0,496,87
+South Carolina,SC,W,15,488,85
+South Carolina,SC,W,30,463,81
+South Carolina,SC,W,45,425,74
+South Carolina,SC,W,60,380,66
+South Carolina,SC,W,75,331,58
+South Carolina,SC,W,90,279,49
+South Carolina,SC,NW,0,496,87
+South Carolina,SC,NW,15,441,77
+South Carolina,SC,NW,30,374,65
+South Carolina,SC,NW,45,307,54
+South Carolina,SC,NW,60,252,44
+South Carolina,SC,NW,75,211,37
+South Carolina,SC,NW,90,181,32
+South Dakota,SD,N,0,469,82
+South Dakota,SD,N,15,382,66
+South Dakota,SD,N,30,296,51
+South Dakota,SD,N,45,222,39
+South Dakota,SD,N,60,166,29
+South Dakota,SD,N,75,141,25
+South Dakota,SD,N,90,131,23
+South Dakota,SD,NE,0,469,82
+South Dakota,SD,NE,15,408,71
+South Dakota,SD,NE,30,343,60
+South Dakota,SD,NE,45,285,50
+South Dakota,SD,NE,60,242,42
+South Dakota,SD,NE,75,209,36
+South Dakota,SD,NE,90,182,32
+South Dakota,SD,E,0,469,82
+South Dakota,SD,E,15,465,81
+South Dakota,SD,E,30,449,78
+South Dakota,SD,E,45,420,73
+South Dakota,SD,E,60,383,67
+South Dakota,SD,E,75,339,59
+South Dakota,SD,E,90,291,51
+South Dakota,SD,SE,0,469,82
+South Dakota,SD,SE,15,517,90
+South Dakota,SD,SE,30,539,94
+South Dakota,SD,SE,45,532,93
+South Dakota,SD,SE,60,500,87
+South Dakota,SD,SE,75,448,78
+South Dakota,SD,SE,90,378,66
+South Dakota,SD,S,0,469,82
+South Dakota,SD,S,15,537,93
+South Dakota,SD,S,30,574,100
+South Dakota,SD,S,45,575,100
+South Dakota,SD,S,60,546,95
+South Dakota,SD,S,75,487,85
+South Dakota,SD,S,90,402,70
+South Dakota,SD,SW,0,469,82
+South Dakota,SD,SW,15,515,90
+South Dakota,SD,SW,30,537,93
+South Dakota,SD,SW,45,529,92
+South Dakota,SD,SW,60,497,86
+South Dakota,SD,SW,75,444,77
+South Dakota,SD,SW,90,374,65
+South Dakota,SD,W,0,469,82
+South Dakota,SD,W,15,464,81
+South Dakota,SD,W,30,446,78
+South Dakota,SD,W,45,417,73
+South Dakota,SD,W,60,380,66
+South Dakota,SD,W,75,336,58
+South Dakota,SD,W,90,288,50
+South Dakota,SD,NW,0,469,82
+South Dakota,SD,NW,15,407,71
+South Dakota,SD,NW,30,342,59
+South Dakota,SD,NW,45,284,49
+South Dakota,SD,NW,60,240,42
+South Dakota,SD,NW,75,208,36
+South Dakota,SD,NW,90,181,31
+Tennessee,TN,N,0,478,86
+Tennessee,TN,N,15,404,73
+Tennessee,TN,N,30,317,57
+Tennessee,TN,N,45,240,43
+Tennessee,TN,N,60,178,32
+Tennessee,TN,N,75,140,25
+Tennessee,TN,N,90,128,23
+Tennessee,TN,NE,0,478,86
+Tennessee,TN,NE,15,426,77
+Tennessee,TN,NE,30,363,66
+Tennessee,TN,NE,45,301,54
+Tennessee,TN,NE,60,250,45
+Tennessee,TN,NE,75,211,38
+Tennessee,TN,NE,90,181,33
+Tennessee,TN,E,0,478,86
+Tennessee,TN,E,15,473,85
+Tennessee,TN,E,30,453,82
+Tennessee,TN,E,45,419,76
+Tennessee,TN,E,60,377,68
+Tennessee,TN,E,75,330,60
+Tennessee,TN,E,90,279,50
+Tennessee,TN,SE,0,478,86
+Tennessee,TN,SE,15,515,93
+Tennessee,TN,SE,30,526,95
+Tennessee,TN,SE,45,509,92
+Tennessee,TN,SE,60,471,85
+Tennessee,TN,SE,75,413,75
+Tennessee,TN,SE,90,341,62
+Tennessee,TN,S,0,478,86
+Tennessee,TN,S,15,531,96
+Tennessee,TN,S,30,554,100
+Tennessee,TN,S,45,544,98
+Tennessee,TN,S,60,503,91
+Tennessee,TN,S,75,436,79
+Tennessee,TN,S,90,348,63
+Tennessee,TN,SW,0,478,86
+Tennessee,TN,SW,15,513,93
+Tennessee,TN,SW,30,523,94
+Tennessee,TN,SW,45,505,91
+Tennessee,TN,SW,60,465,84
+Tennessee,TN,SW,75,408,74
+Tennessee,TN,SW,90,337,61
+Tennessee,TN,W,0,478,86
+Tennessee,TN,W,15,471,85
+Tennessee,TN,W,30,449,81
+Tennessee,TN,W,45,414,75
+Tennessee,TN,W,60,372,67
+Tennessee,TN,W,75,325,59
+Tennessee,TN,W,90,275,50
+Tennessee,TN,NW,0,478,86
+Tennessee,TN,NW,15,425,77
+Tennessee,TN,NW,30,360,65
+Tennessee,TN,NW,45,297,54
+Tennessee,TN,NW,60,246,44
+Tennessee,TN,NW,75,208,38
+Tennessee,TN,NW,90,178,32
+Texas,TX,N,0,520,88
+Texas,TX,N,15,445,75
+Texas,TX,N,30,351,59
+Texas,TX,N,45,265,45
+Texas,TX,N,60,194,33
+Texas,TX,N,75,145,24
+Texas,TX,N,90,130,22
+Texas,TX,NE,0,520,88
+Texas,TX,NE,15,468,79
+Texas,TX,NE,30,401,68
+Texas,TX,NE,45,331,56
+Texas,TX,NE,60,272,46
+Texas,TX,NE,75,227,38
+Texas,TX,NE,90,193,33
+Texas,TX,E,0,520,88
+Texas,TX,E,15,515,87
+Texas,TX,E,30,492,83
+Texas,TX,E,45,454,77
+Texas,TX,E,60,408,69
+Texas,TX,E,75,356,60
+Texas,TX,E,90,301,51
+Texas,TX,SE,0,520,88
+Texas,TX,SE,15,557,94
+Texas,TX,SE,30,565,95
+Texas,TX,SE,45,543,92
+Texas,TX,SE,60,497,84
+Texas,TX,SE,75,432,73
+Texas,TX,SE,90,355,60
+Texas,TX,S,0,520,88
+Texas,TX,S,15,573,97
+Texas,TX,S,30,592,100
+Texas,TX,S,45,575,97
+Texas,TX,S,60,526,89
+Texas,TX,S,75,448,76
+Texas,TX,S,90,350,59
+Texas,TX,SW,0,520,88
+Texas,TX,SW,15,555,94
+Texas,TX,SW,30,561,95
+Texas,TX,SW,45,538,91
+Texas,TX,SW,60,491,83
+Texas,TX,SW,75,427,72
+Texas,TX,SW,90,350,59
+Texas,TX,W,0,520,88
+Texas,TX,W,15,512,86
+Texas,TX,W,30,487,82
+Texas,TX,W,45,448,76
+Texas,TX,W,60,401,68
+Texas,TX,W,75,349,59
+Texas,TX,W,90,295,50
+Texas,TX,NW,0,520,88
+Texas,TX,NW,15,466,79
+Texas,TX,NW,30,397,67
+Texas,TX,NW,45,327,55
+Texas,TX,NW,60,269,45
+Texas,TX,NW,75,224,38
+Texas,TX,NW,90,191,32
+Utah,UT,N,0,506,83
+Utah,UT,N,15,418,69
+Utah,UT,N,30,323,53
+Utah,UT,N,45,240,40
+Utah,UT,N,60,174,29
+Utah,UT,N,75,141,23
+Utah,UT,N,90,131,22
+Utah,UT,NE,0,506,83
+Utah,UT,NE,15,448,74
+Utah,UT,NE,30,382,63
+Utah,UT,NE,45,317,52
+Utah,UT,NE,60,266,44
+Utah,UT,NE,75,227,37
+Utah,UT,NE,90,196,32
+Utah,UT,E,0,506,83
+Utah,UT,E,15,507,84
+Utah,UT,E,30,493,81
+Utah,UT,E,45,461,76
+Utah,UT,E,60,420,69
+Utah,UT,E,75,370,61
+Utah,UT,E,90,315,52
+Utah,UT,SE,0,506,83
+Utah,UT,SE,15,557,92
+Utah,UT,SE,30,580,96
+Utah,UT,SE,45,567,93
+Utah,UT,SE,60,529,87
+Utah,UT,SE,75,469,77
+Utah,UT,SE,90,391,64
+Utah,UT,S,0,506,83
+Utah,UT,S,15,574,95
+Utah,UT,S,30,607,100
+Utah,UT,S,45,600,99
+Utah,UT,S,60,560,92
+Utah,UT,S,75,490,81
+Utah,UT,S,90,395,65
+Utah,UT,SW,0,506,83
+Utah,UT,SW,15,549,90
+Utah,UT,SW,30,565,93
+Utah,UT,SW,45,548,90
+Utah,UT,SW,60,508,84
+Utah,UT,SW,75,447,74
+Utah,UT,SW,90,371,61
+Utah,UT,W,0,506,83
+Utah,UT,W,15,496,82
+Utah,UT,W,30,473,78
+Utah,UT,W,45,437,72
+Utah,UT,W,60,394,65
+Utah,UT,W,75,346,57
+Utah,UT,W,90,294,48
+Utah,UT,NW,0,506,83
+Utah,UT,NW,15,440,72
+Utah,UT,NW,30,368,61
+Utah,UT,NW,45,300,49
+Utah,UT,NW,60,250,41
+Utah,UT,NW,75,213,35
+Utah,UT,NW,90,185,30
+Vermont,VT,N,0,423,84
+Vermont,VT,N,15,354,70
+Vermont,VT,N,30,283,56
+Vermont,VT,N,45,219,43
+Vermont,VT,N,60,168,33
+Vermont,VT,N,75,146,29
+Vermont,VT,N,90,136,27
+Vermont,VT,NE,0,423,84
+Vermont,VT,NE,15,375,74
+Vermont,VT,NE,30,321,64
+Vermont,VT,NE,45,274,54
+Vermont,VT,NE,60,236,47
+Vermont,VT,NE,75,206,41
+Vermont,VT,NE,90,181,36
+Vermont,VT,E,0,423,84
+Vermont,VT,E,15,420,83
+Vermont,VT,E,30,405,80
+Vermont,VT,E,45,383,76
+Vermont,VT,E,60,353,70
+Vermont,VT,E,75,316,63
+Vermont,VT,E,90,273,54
+Vermont,VT,SE,0,423,84
+Vermont,VT,SE,15,460,91
+Vermont,VT,SE,30,474,94
+Vermont,VT,SE,45,471,93
+Vermont,VT,SE,60,447,89
+Vermont,VT,SE,75,403,80
+Vermont,VT,SE,90,343,68
+Vermont,VT,S,0,423,84
+Vermont,VT,S,15,475,94
+Vermont,VT,S,30,501,99
+Vermont,VT,S,45,504,100
+Vermont,VT,S,60,480,95
+Vermont,VT,S,75,431,86
+Vermont,VT,S,90,358,71
+Vermont,VT,SW,0,423,84
+Vermont,VT,SW,15,457,91
+Vermont,VT,SW,30,470,93
+Vermont,VT,SW,45,465,92
+Vermont,VT,SW,60,440,87
+Vermont,VT,SW,75,396,79
+Vermont,VT,SW,90,337,67
+Vermont,VT,W,0,423,84
+Vermont,VT,W,15,416,83
+Vermont,VT,W,30,399,79
+Vermont,VT,W,45,376,75
+Vermont,VT,W,60,346,69
+Vermont,VT,W,75,309,61
+Vermont,VT,W,90,268,53
+Vermont,VT,NW,0,423,84
+Vermont,VT,NW,15,373,74
+Vermont,VT,NW,30,317,63
+Vermont,VT,NW,45,269,53
+Vermont,VT,NW,60,232,46
+Vermont,VT,NW,75,203,40
+Vermont,VT,NW,90,179,36
+Virginia,VA,N,0,465,84
+Virginia,VA,N,15,387,70
+Virginia,VA,N,30,300,54
+Virginia,VA,N,45,225,41
+Virginia,VA,N,60,166,30
+Virginia,VA,N,75,132,24
+Virginia,VA,N,90,121,22
+Virginia,VA,NE,0,465,84
+Virginia,VA,NE,15,412,75
+Virginia,VA,NE,30,351,64
+Virginia,VA,NE,45,290,53
+Virginia,VA,NE,60,240,44
+Virginia,VA,NE,75,202,37
+Virginia,VA,NE,90,173,31
+Virginia,VA,E,0,465,84
+Virginia,VA,E,15,463,84
+Virginia,VA,E,30,446,81
+Virginia,VA,E,45,413,75
+Virginia,VA,E,60,371,67
+Virginia,VA,E,75,324,59
+Virginia,VA,E,90,273,50
+Virginia,VA,SE,0,465,84
+Virginia,VA,SE,15,507,92
+Virginia,VA,SE,30,523,95
+Virginia,VA,SE,45,507,92
+Virginia,VA,SE,60,469,85
+Virginia,VA,SE,75,411,75
+Virginia,VA,SE,90,340,62
+Virginia,VA,S,0,465,84
+Virginia,VA,S,15,523,95
+Virginia,VA,S,30,551,100
+Virginia,VA,S,45,541,98
+Virginia,VA,S,60,502,91
+Virginia,VA,S,75,436,79
+Virginia,VA,S,90,349,63
+Virginia,VA,SW,0,465,84
+Virginia,VA,SW,15,502,91
+Virginia,VA,SW,30,514,93
+Virginia,VA,SW,45,495,90
+Virginia,VA,SW,60,456,83
+Virginia,VA,SW,75,398,72
+Virginia,VA,SW,90,329,60
+Virginia,VA,W,0,465,84
+Virginia,VA,W,15,456,83
+Virginia,VA,W,30,434,79
+Virginia,VA,W,45,397,72
+Virginia,VA,W,60,355,64
+Virginia,VA,W,75,308,56
+Virginia,VA,W,90,260,47
+Virginia,VA,NW,0,465,84
+Virginia,VA,NW,15,407,74
+Virginia,VA,NW,30,341,62
+Virginia,VA,NW,45,278,50
+Virginia,VA,NW,60,229,42
+Virginia,VA,NW,75,193,35
+Virginia,VA,NW,90,166,30
+Washington,WA,N,0,398,82
+Washington,WA,N,15,329,68
+Washington,WA,N,30,259,54
+Washington,WA,N,45,194,40
+Washington,WA,N,60,145,30
+Washington,WA,N,75,127,26
+Washington,WA,N,90,118,24
+Washington,WA,NE,0,398,82
+Washington,WA,NE,15,347,72
+Washington,WA,NE,30,293,61
+Washington,WA,NE,45,245,51
+Washington,WA,NE,60,210,43
+Washington,WA,NE,75,183,38
+Washington,WA,NE,90,161,33
+Washington,WA,E,0,398,82
+Washington,WA,E,15,392,81
+Washington,WA,E,30,378,78
+Washington,WA,E,45,354,73
+Washington,WA,E,60,324,67
+Washington,WA,E,75,289,60
+Washington,WA,E,90,249,52
+Washington,WA,SE,0,398,82
+Washington,WA,SE,15,435,90
+Washington,WA,SE,30,452,94
+Washington,WA,SE,45,445,92
+Washington,WA,SE,60,419,87
+Washington,WA,SE,75,375,78
+Washington,WA,SE,90,317,66
+Washington,WA,S,0,398,82
+Washington,WA,S,15,454,94
+Washington,WA,S,30,483,100
+Washington,WA,S,45,483,100
+Washington,WA,S,60,457,95
+Washington,WA,S,75,407,84
+Washington,WA,S,90,336,70
+Washington,WA,SW,0,398,82
+Washington,WA,SW,15,439,91
+Washington,WA,SW,30,459,95
+Washington,WA,SW,45,455,94
+Washington,WA,SW,60,429,89
+Washington,WA,SW,75,385,80
+Washington,WA,SW,90,326,67
+Washington,WA,W,0,398,82
+Washington,WA,W,15,398,82
+Washington,WA,W,30,388,80
+Washington,WA,W,45,367,76
+Washington,WA,W,60,338,70
+Washington,WA,W,75,302,63
+Washington,WA,W,90,261,54
+Washington,WA,NW,0,398,82
+Washington,WA,NW,15,352,73
+Washington,WA,NW,30,301,62
+Washington,WA,NW,45,255,53
+Washington,WA,NW,60,220,46
+Washington,WA,NW,75,193,40
+Washington,WA,NW,90,169,35
+West Virginia,WV,N,0,441,86
+West Virginia,WV,N,15,374,73
+West Virginia,WV,N,30,296,58
+West Virginia,WV,N,45,227,44
+West Virginia,WV,N,60,171,33
+West Virginia,WV,N,75,138,27
+West Virginia,WV,N,90,126,25
+West Virginia,WV,NE,0,441,86
+West Virginia,WV,NE,15,392,77
+West Virginia,WV,NE,30,335,66
+West Virginia,WV,NE,45,279,55
+West Virginia,WV,NE,60,233,46
+West Virginia,WV,NE,75,198,39
+West Virginia,WV,NE,90,171,33
+West Virginia,WV,E,0,441,86
+West Virginia,WV,E,15,434,85
+West Virginia,WV,E,30,415,81
+West Virginia,WV,E,45,383,75
+West Virginia,WV,E,60,345,68
+West Virginia,WV,E,75,302,59
+West Virginia,WV,E,90,256,50
+West Virginia,WV,SE,0,441,86
+West Virginia,WV,SE,15,473,93
+West Virginia,WV,SE,30,483,95
+West Virginia,WV,SE,45,467,91
+West Virginia,WV,SE,60,431,84
+West Virginia,WV,SE,75,378,74
+West Virginia,WV,SE,90,314,61
+West Virginia,WV,S,0,441,86
+West Virginia,WV,S,15,490,96
+West Virginia,WV,S,30,511,100
+West Virginia,WV,S,45,502,98
+West Virginia,WV,S,60,466,91
+West Virginia,WV,S,75,406,79
+West Virginia,WV,S,90,326,64
+West Virginia,WV,SW,0,441,86
+West Virginia,WV,SW,15,475,93
+West Virginia,WV,SW,30,486,95
+West Virginia,WV,SW,45,471,92
+West Virginia,WV,SW,60,436,85
+West Virginia,WV,SW,75,384,75
+West Virginia,WV,SW,90,319,62
+West Virginia,WV,W,0,441,86
+West Virginia,WV,W,15,437,86
+West Virginia,WV,W,30,419,82
+West Virginia,WV,W,45,388,76
+West Virginia,WV,W,60,351,69
+West Virginia,WV,W,75,307,60
+West Virginia,WV,W,90,261,51
+West Virginia,WV,NW,0,441,86
+West Virginia,WV,NW,15,394,77
+West Virginia,WV,NW,30,337,66
+West Virginia,WV,NW,45,281,55
+West Virginia,WV,NW,60,235,46
+West Virginia,WV,NW,75,200,39
+West Virginia,WV,NW,90,172,34
+Wisconsin,WI,N,0,409,85
+Wisconsin,WI,N,15,342,71
+Wisconsin,WI,N,30,271,56
+Wisconsin,WI,N,45,206,43
+Wisconsin,WI,N,60,154,32
+Wisconsin,WI,N,75,129,27
+Wisconsin,WI,N,90,119,25
+Wisconsin,WI,NE,0,409,85
+Wisconsin,WI,NE,15,363,75
+Wisconsin,WI,NE,30,309,64
+Wisconsin,WI,NE,45,258,53
+Wisconsin,WI,NE,60,218,45
+Wisconsin,WI,NE,75,187,39
+Wisconsin,WI,NE,90,162,33
+Wisconsin,WI,E,0,409,85
+Wisconsin,WI,E,15,406,84
+Wisconsin,WI,E,30,391,81
+Wisconsin,WI,E,45,364,75
+Wisconsin,WI,E,60,329,68
+Wisconsin,WI,E,75,290,60
+Wisconsin,WI,E,90,247,51
+Wisconsin,WI,SE,0,409,85
+Wisconsin,WI,SE,15,445,92
+Wisconsin,WI,SE,30,459,95
+Wisconsin,WI,SE,45,449,93
+Wisconsin,WI,SE,60,419,87
+Wisconsin,WI,SE,75,371,77
+Wisconsin,WI,SE,90,310,64
+Wisconsin,WI,S,0,409,85
+Wisconsin,WI,S,15,459,95
+Wisconsin,WI,S,30,484,100
+Wisconsin,WI,S,45,480,99
+Wisconsin,WI,S,60,450,93
+Wisconsin,WI,S,75,396,82
+Wisconsin,WI,S,90,322,67
+Wisconsin,WI,SW,0,409,85
+Wisconsin,WI,SW,15,442,91
+Wisconsin,WI,SW,30,454,94
+Wisconsin,WI,SW,45,443,92
+Wisconsin,WI,SW,60,412,85
+Wisconsin,WI,SW,75,364,75
+Wisconsin,WI,SW,90,304,63
+Wisconsin,WI,W,0,409,85
+Wisconsin,WI,W,15,402,83
+Wisconsin,WI,W,30,384,79
+Wisconsin,WI,W,45,356,74
+Wisconsin,WI,W,60,322,67
+Wisconsin,WI,W,75,282,58
+Wisconsin,WI,W,90,240,50
+Wisconsin,WI,NW,0,409,85
+Wisconsin,WI,NW,15,360,74
+Wisconsin,WI,NW,30,305,63
+Wisconsin,WI,NW,45,253,52
+Wisconsin,WI,NW,60,212,44
+Wisconsin,WI,NW,75,182,38
+Wisconsin,WI,NW,90,158,33
+Wyoming,WY,N,0,519,82
+Wyoming,WY,N,15,424,67
+Wyoming,WY,N,30,324,51
+Wyoming,WY,N,45,240,38
+Wyoming,WY,N,60,176,28
+Wyoming,WY,N,75,145,23
+Wyoming,WY,N,90,136,22
+Wyoming,WY,NE,0,519,82
+Wyoming,WY,NE,15,459,73
+Wyoming,WY,NE,30,391,62
+Wyoming,WY,NE,45,327,52
+Wyoming,WY,NE,60,276,44
+Wyoming,WY,NE,75,237,38
+Wyoming,WY,NE,90,205,32
+Wyoming,WY,E,0,519,82
+Wyoming,WY,E,15,523,83
+Wyoming,WY,E,30,510,81
+Wyoming,WY,E,45,481,76
+Wyoming,WY,E,60,440,70
+Wyoming,WY,E,75,389,62
+Wyoming,WY,E,90,333,53
+Wyoming,WY,SE,0,519,82
+Wyoming,WY,SE,15,576,91
+Wyoming,WY,SE,30,603,96
+Wyoming,WY,SE,45,597,95
+Wyoming,WY,SE,60,562,89
+Wyoming,WY,SE,75,501,79
+Wyoming,WY,SE,90,421,67
+Wyoming,WY,S,0,519,82
+Wyoming,WY,S,15,592,94
+Wyoming,WY,S,30,631,100
+Wyoming,WY,S,45,629,100
+Wyoming,WY,S,60,593,94
+Wyoming,WY,S,75,525,83
+Wyoming,WY,S,90,429,68
+Wyoming,WY,SW,0,519,82
+Wyoming,WY,SW,15,564,89
+Wyoming,WY,SW,30,581,92
+Wyoming,WY,SW,45,567,90
+Wyoming,WY,SW,60,529,84
+Wyoming,WY,SW,75,469,74
+Wyoming,WY,SW,90,392,62
+Wyoming,WY,W,0,519,82
+Wyoming,WY,W,15,505,80
+Wyoming,WY,W,30,479,76
+Wyoming,WY,W,45,441,70
+Wyoming,WY,W,60,398,63
+Wyoming,WY,W,75,350,55
+Wyoming,WY,W,90,299,47
+Wyoming,WY,NW,0,519,82
+Wyoming,WY,NW,15,446,71
+Wyoming,WY,NW,30,366,58
+Wyoming,WY,NW,45,297,47
+Wyoming,WY,NW,60,247,39
+Wyoming,WY,NW,75,212,34
+Wyoming,WY,NW,90,186,29

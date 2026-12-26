@@ -1,0 +1,14 @@
+date,kit,seller,panel_watts,inverter_watts,price_usd,usd_per_panel_watt,note,source
+2026-12-25,Rowkin Solo,Rowkin,420,420,499,1.19,includes $40 shipping,https://rowkin.com/shop/rowkin-solo-420w-plug-in-solar-kit
+2026-12-25,Rowkin Dual,Rowkin,840,900,899,1.07,,https://rowkin.com/shop/rowkin-dual-840w-plug-in-solar-kit
+2026-12-25,Bright Saver 180,Bright Saver,180,360,399,2.22,members pay $299,https://www.brightsaver.org/balcony-solar-kits
+2026-12-25,Bright Saver 360,Bright Saver,360,360,599,1.66,members pay $432,https://www.brightsaver.org/balcony-solar-kits
+2026-12-25,US Solar Supplier 1180,US Solar Supplier,1180,900,879,0.74,plus shipping; no mounts,https://ussolarsupplier.com/products/1180w-plug-in-solar-kit-with-apsystems-ez1-microinverter-hanersun-590w-panels-home-solar-kit
+2026-12-25,NAZ Solar Electric 870,NAZ Solar Electric,870,900,1132,1.30,with ground stands,https://www.solar-electric.com/solar-panel-system-kits/plug-in-solar-kits.html
+2026-12-25,Mango Power S,Mango Power,1200,1120,2399,2.00,,https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit
+2026-12-25,CraftStrom Eco-Line 800,CraftStrom,800,800,1500,1.88,plus shipping,https://craftstrom.com/product/800-watt-eco-line-plugplay-solar/
+2026-12-25,CraftStrom Eco-Line 1200,CraftStrom,1200,1200,2250,1.88,plus shipping,https://craftstrom.com/product/1200-watt-eco-line-plugplay-solar/
+2026-12-26,NAZ Solar Electric 870,NAZ Solar Electric,870,900,1171,1.35,with ground stands; was 1132 on 2026-12-25,https://www.solar-electric.com/naz-balcony-solar-ballast-rack-kit-001.html
+2026-12-26,OwnWatts 350 balcony,OwnWatts,350,360,579,1.65,shipping included; ties for a railing,https://myownwatts.com/products/350w-balcony-solar-kit
+2026-12-26,OwnWatts 440 ground,OwnWatts,440,360,799,1.82,shipping included; with ground rack; 825 with the 420 W inverter,https://myownwatts.com/products/440w-plug-in-solar-ground-kit-hoymiles
+2026-12-26,OwnWatts 880 ground,OwnWatts,880,900,1199,1.36,shipping included; with ground racks; 1299 with export meter,https://myownwatts.com/products/880w-plug-in-solar-ground-kit-apsystems

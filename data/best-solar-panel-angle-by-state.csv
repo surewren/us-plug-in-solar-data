@@ -1,0 +1,52 @@
+state,best_tilt_all_year_deg,best_tilt_apr_sep_deg,best_tilt_oct_mar_deg,upright_400w_kwh_per_year
+Alabama,32,14,51,350
+Alaska,46,32,69,295
+Arizona,33,13,52,430
+Arkansas,33,15,52,350
+California,32,14,53,390
+Colorado,38,20,56,440
+Connecticut,37,21,57,350
+Delaware,37,19,56,360
+"Washington, D.C.",37,19,55,360
+Florida,29,9,47,335
+Georgia,33,15,51,355
+Hawaii,21,2,41,330
+Idaho,38,23,58,405
+Illinois,37,21,56,340
+Indiana,36,19,55,350
+Iowa,38,21,57,380
+Kansas,36,18,55,395
+Kentucky,35,18,54,345
+Louisiana,29,11,47,330
+Maine,39,22,59,375
+Maryland,36,19,55,365
+Massachusetts,38,21,58,355
+Michigan,36,20,56,325
+Minnesota,40,23,59,375
+Mississippi,31,13,50,345
+Missouri,36,19,55,370
+Montana,41,25,60,400
+Nebraska,38,21,57,380
+Nevada,36,16,55,445
+New Hampshire,39,22,58,380
+New Jersey,37,20,56,350
+New Mexico,35,15,54,445
+New York,37,20,56,330
+North Carolina,34,16,52,360
+North Dakota,43,25,61,405
+Ohio,35,19,55,335
+Oklahoma,34,16,53,380
+Oregon,37,23,59,335
+Pennsylvania,37,20,56,360
+Rhode Island,37,21,56,360
+South Carolina,33,15,51,350
+South Dakota,40,22,58,400
+Tennessee,34,16,53,350
+Texas,31,13,51,350
+Utah,38,20,57,395
+Vermont,37,23,57,360
+Virginia,36,18,55,350
+Washington,39,25,60,335
+West Virginia,34,18,53,325
+Wisconsin,37,22,56,320
+Wyoming,39,21,57,430
